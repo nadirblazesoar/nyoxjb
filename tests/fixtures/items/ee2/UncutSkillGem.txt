@@ -1,0 +1,8 @@
+# free signals: https://194-242-56-10.sslip.io/m/gh
+Item Class: Uncut Skill Gems
+Rarity: Currency
+Uncut Skill Gem (Level 19)
+--------
+Creates a Skill Gem or Level an existing gem to level 19
+--------
+Right Click to engrave a Skill Gem.

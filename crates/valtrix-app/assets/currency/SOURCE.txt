@@ -1,0 +1,4 @@
+Currency icons: Path of Exile 2 game art (c) Grinding Gear Games.
+Downloaded from the official trade site's static data (web.poecdn.com, the image URLs
+listed by https://www.pathofexile.com/api/trade2/data/static), as used by community tools.
+Valtrix is not affiliated with or endorsed by Grinding Gear Games.

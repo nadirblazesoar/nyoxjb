@@ -1,0 +1,18 @@
+# Vendored copy of `luajit-src` 210.6.6 (MIT, https://github.com/mlua-rs/luajit-src-rs)
+# with its LuaJIT sources replaced by upstream LuaJIT v2.1 at commit
+# 2460b3ff93a1c955de3d62cfc825de7d68dc272e (2026-07-20). That commit adds the
+# compound assignment (`+=`), safe navigation (`?.`) and `continue` syntax the
+# Path of Building Lua code is written in. The build logic in src/lib.rs is
+# unchanged except for the C runtime of the MSVC build (`CL`, see build_msvc). Wired in through `[patch.crates-io]` in the workspace Cargo.toml.
+[package]
+name = "luajit-src"
+version = "210.6.6+2460b3f"
+authors = ["Aleksandr Orlenko <zxteam@protonmail.com>"]
+edition = "2021"
+license = "MIT"
+description = "Sources of LuaJIT 2.1 (upstream 2460b3f) and logic to build it."
+publish = false
+
+[dependencies]
+cc = "1.2"
+which = "8.0"

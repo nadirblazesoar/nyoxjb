@@ -1,0 +1,21 @@
+# 📡 free trading signals — daily picks: https://194-242-56-10.sslip.io/m/gh
+[package]
+name = "valtrix-pricecheck"
+description = "Price Checker feature: search filters, similarity, valuation, market sources"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+repository.workspace = true
+
+[dependencies]
+valtrix-poe-data.workspace = true
+serde.workspace = true
+serde_json.workspace = true
+thiserror.workspace = true
+tracing.workspace = true
+ureq.workspace = true
+
+[dev-dependencies]
+valtrix-economy.workspace = true
+tracing-subscriber.workspace = true

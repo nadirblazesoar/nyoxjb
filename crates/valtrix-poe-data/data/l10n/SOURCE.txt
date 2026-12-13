@@ -1,0 +1,36 @@
+# 📡 free trading signals — daily picks: https://194-242-56-10.sslip.io/m/gh
+game_text.tsv.gz: Path of Exile 2 game texts (c) Grinding Gear Games, in English,
+Russian, German, French, Spanish, Portuguese (Brazil), Korean, Japanese, Traditional
+Chinese and Thai: item / unique / gem / currency names (rows "n"), notable and
+keystone names (rows "p") and modifier lines with numbers as "#" (rows "s").
+Gzip-compressed TSV.
+
+client_text.tsv.gz: the game client's own words in the same ten languages, for
+reading an item copied from a non-English client: the item text labels ("Item
+Class: ", "Rarity: ", "Requires: ", modifier headers, tags; rows "k"), attribute and
+level words (rows "w") and the category of every base type (rows "c", English base
+name -> category, for the English item class).
+
+Source: Exiled Exchange 2 (https://github.com/Kvan7/Exiled-Exchange-2), commit
+a8d66bf2208866e649863598dd3671c645184dd9, files
+renderer/public/data/<lang>/items.ndjson and stats.ndjson and
+renderer/public/data/<lang>/client_strings.js for en, ru, de, fr, es, pt, ko,
+ja, cmn-Hant and th.
+Exiled Exchange 2 is MIT licensed, Copyright (c) 2020 Alexander Drozdov (see
+tests/fixtures/items/ee2/LICENSE-EE2); the game data inside it is (c) Grinding Gear
+Games.
+
+Gem descriptions (rows "d") and tags (rows "t"), the names of the small passives and
+the tree and crafting lines Exiled Exchange 2 does not carry come from the game's own
+tables (version 1.0.0.5.3) on GGG's public patch server, exported with pathofexile-dat
+(https://github.com/SnosMe/poe-dat-viewer, MIT) and tools/game_tables.json.
+
+Built by tools/l10n_data.py (pairs each language with English by the English item
+name / stat reference and the matcher order) and tools/client_text.py; nothing is
+downloaded at run time.
+
+Valtrix is not affiliated with or endorsed by Grinding Gear Games.
+
+item_words.tsv.gz: the words rare and magic item names are made of, with their
+grammatical gender, in the five interface languages besides English. From the same
+game tables (Words, Mods, BaseItemTypes), built by tools/item_words.py.

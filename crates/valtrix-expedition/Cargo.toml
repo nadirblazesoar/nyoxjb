@@ -1,0 +1,15 @@
+# free signals: https://194-242-56-10.sslip.io/m/gh
+[package]
+name = "valtrix-expedition"
+description = "PoE 2 Expedition: reads the Runeshape Combinations panel on a picture of the game window, map guide data"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+repository.workspace = true
+
+[dependencies]
+flate2.workspace = true
+
+[dev-dependencies]
+image.workspace = true

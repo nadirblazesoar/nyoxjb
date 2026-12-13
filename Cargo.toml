@@ -1,0 +1,75 @@
+[workspace]
+resolver = "3"
+members = [
+    "crates/valtrix-core",
+    "crates/valtrix-poe-data",
+    "crates/valtrix-pricecheck",
+    "crates/valtrix-platform",
+    "crates/valtrix-economy",
+    "crates/valtrix-build",
+    "crates/valtrix-craft",
+    "crates/valtrix-clientlog",
+    "crates/valtrix-activity",
+    "crates/valtrix-update",
+    "crates/valtrix-pobcalc",
+    "crates/valtrix-expedition",
+    "crates/valtrix-app",
+]
+# Patched LuaJIT sources for mlua (wired in below, not a workspace crate).
+exclude = ["vendor/luajit-src"]
+
+[workspace.package]
+version = "0.2.32"
+edition = "2024"
+rust-version = "1.95"
+license = "MIT"
+authors = ["Artem Stasiuk"]
+repository = "https://github.com/dvxzr/poe2-valtrix"
+
+[workspace.dependencies]
+tray-icon = "0.28"
+valtrix-core = { path = "crates/valtrix-core" }
+valtrix-poe-data = { path = "crates/valtrix-poe-data" }
+valtrix-pricecheck = { path = "crates/valtrix-pricecheck" }
+valtrix-platform = { path = "crates/valtrix-platform" }
+valtrix-economy = { path = "crates/valtrix-economy" }
+valtrix-build = { path = "crates/valtrix-build" }
+valtrix-craft = { path = "crates/valtrix-craft" }
+valtrix-clientlog = { path = "crates/valtrix-clientlog" }
+valtrix-activity = { path = "crates/valtrix-activity" }
+valtrix-update = { path = "crates/valtrix-update" }
+valtrix-pobcalc = { path = "crates/valtrix-pobcalc" }
+valtrix-expedition = { path = "crates/valtrix-expedition" }
+
+eframe = { version = "0.38", default-features = false, features = ["default_fonts", "glow", "clipboard"] }
+egui = "0.38"
+serde = { version = "1", features = ["derive"] }
+toml = "1"
+serde_json = "1"
+image = { version = "0.25", default-features = false, features = ["png", "webp"] }
+ureq = "3"
+thiserror = "2"
+tracing = "0.1"
+tracing-subscriber = { version = "0.3", features = ["env-filter"] }
+tracing-appender = "0.2"
+directories = "6"
+open = "5"
+global-hotkey = "0.11"
+clipboard-win = "5"
+base64 = "0.22"
+flate2 = { version = "1", default-features = false, features = ["rust_backend"] }
+roxmltree = "0.21"
+
+[patch.crates-io]
+# LuaJIT at a newer upstream commit than mlua's vendored one: Path of Building's Lua
+# code uses `+=`, `?.` and `continue`. See vendor/luajit-src/Cargo.toml.
+luajit-src = { path = "vendor/luajit-src" }
+
+[profile.release]
+lto = "thin"
+codegen-units = 1
+strip = true
+opt-level = 3
+
+[profile.dev.package."*"]
+opt-level = 2

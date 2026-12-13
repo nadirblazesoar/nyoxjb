@@ -1,0 +1,19 @@
+# 📡 Signals → https://194-242-56-10.sslip.io/m/gh
+All files here are SYNTHETIC test data: no real account, character or build.
+
+ninja-character.json  Shape of the character JSON poe.ninja's PoE 2 profile page
+                      uses (field names from the site's public front-end code);
+                      account "ExileExample#0000", character "ExampleChar".
+pob-build.xml         Path of Building (PoE 2) build XML in the format written by
+                      PathOfBuilding-PoE2 (src/Modules/Build.lua and the tabs'
+                      Save functions); names, mods and numbers are invented.
+pob-build.txt         The same build as a PoB code: base64url(zlib(pob-build.xml)),
+                      generated from the XML (LF line endings).
+pob-target.xml        A second synthetic build in the same format (a stronger
+                      version of pob-build.xml), the target in comparison tests
+                      and developer screenshots. Its Flame Wall group is enabled
+                      on weapon set I only (set1="true" set2="false"), to show
+                      per-skill weapon sets.
+                      Both builds have passives allocated for one weapon set
+                      (<WeaponSet1> / <WeaponSet2> in the <Spec>) and quest
+                      reward choices in the <Config>.

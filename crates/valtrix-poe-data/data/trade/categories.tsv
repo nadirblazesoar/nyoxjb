@@ -1,0 +1,68 @@
+# category	en	ru
+weapon	Any Weapon	Любое оружие
+weapon.onemelee	Any One-Handed Melee Weapon	Любое одноручное оружие ближнего боя
+weapon.unarmed	Unarmed	Без оружия
+weapon.claw	Claw	Коготь
+weapon.dagger	Dagger	Кинжал
+weapon.onesword	One-Handed Sword	Одноручный меч
+weapon.oneaxe	One-Handed Axe	Одноручный топор
+weapon.onemace	One-Handed Mace	Одноручная булава
+weapon.spear	Spear	Копьё
+weapon.flail	Flail	Кистень
+weapon.twomelee	Any Two-Handed Melee Weapon	Любое двуручное оружие ближнего боя
+weapon.twosword	Two-Handed Sword	Двуручный меч
+weapon.twoaxe	Two-Handed Axe	Двуручный топор
+weapon.twomace	Two-Handed Mace	Двуручная булава
+weapon.warstaff	Quarterstaff	Боевой посох
+weapon.talisman	Talisman	Талисманы
+weapon.ranged	Any Ranged Weapon	Любое оружие дальнего боя
+weapon.bow	Bow	Лук
+weapon.crossbow	Crossbow	Самострел
+weapon.caster	Any Caster Weapon	Любое чародейское оружие
+weapon.wand	Wand	Жезл
+weapon.sceptre	Sceptre	Скипетр
+weapon.staff	Staff	Посох
+weapon.rod	Fishing Rod	Удочка
+weapon.trap	Trap	Trap
+armour	Any Armour	Любой доспех
+armour.helmet	Helmet	Шлем
+armour.chest	Body Armour	Нательная броня
+armour.gloves	Gloves	Перчатки
+armour.boots	Boots	Сапоги
+armour.quiver	Quiver	Колчан
+armour.shield	Any Shield	Any Shield
+armour.towershield	Tower Shield	Tower Shield
+armour.targe	Targe	Targe
+armour.crestshield	Crest Shield	Crest Shield
+armour.focus	Focus	Фокус
+armour.buckler	Buckler	Баклер
+accessory	Any Accessory	Любая бижутерия
+accessory.amulet	Amulet	Амулет
+accessory.belt	Belt	Пояс
+accessory.ring	Ring	Кольцо
+gem	Any Gem	Любой камень
+gem.activegem	Skill Gem	Камень умения
+gem.supportgem	Support Gem	Камень поддержки
+gem.metagem	Meta Gem	Мета-камень
+jewel	Any Jewel	Любой самоцвет
+flask	Any Flask	Любой флакон
+flask.life	Life Flask	Флакон жизни
+flask.mana	Mana Flask	Флакон маны
+flask.charm	Charm	Оберег
+map	Any Endgame Item	Любой высокоуровневый предмет
+map.waystone	Waystone	Путевой камень
+map.fragment	Map Fragment	Фрагмент карты
+map.logbook	Logbook	Журнал
+map.breachstone	Breachstone	Камень Разлома
+map.barya	Barya	Бария
+map.bosskey	Pinnacle Key	Верховный ключ
+map.ultimatum	Ultimatum Key	Ключ Ультиматума
+map.tablet	Tablet	Плитка
+card	Divination Card	Гадальная карта
+sanctum.relic	Relic	Реликвия
+currency	Any Currency	Любая валюта
+currency.omen	Omen	Предсказание
+currency.socketable	Any Augment	Любой усилитель
+currency.rune	Rune	Руна
+currency.soulcore	Soul Core	Ядро душ
+currency.idol	Idol	Идол

@@ -1,0 +1,19 @@
+[package]
+name = "valtrix-build"
+description = "Build viewer: Path of Building (PoE 2) codes and pasted poe.ninja character data"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+repository.workspace = true
+
+[dependencies]
+serde.workspace = true
+serde_json.workspace = true
+thiserror.workspace = true
+tracing.workspace = true
+ureq.workspace = true
+base64.workspace = true
+flate2.workspace = true
+roxmltree.workspace = true
+directories.workspace = true

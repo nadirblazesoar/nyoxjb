@@ -1,0 +1,13 @@
+icons.pack: Path of Exile 2 game art (c) Grinding Gear Games.
+
+- Item, unique, skill gem, rune / soul core / idol and essence art: extracted from the game client by RePoE
+  (https://github.com/repoe-fork/poe2, export 1.0.0.5.2, commit
+  a017a6330c38b69eafc4f6d7e88db9944e417813), downloaded from its GitHub Pages site by
+  tools/repoe_icons.py and downscaled (items up to 192 px, gems 48 px, runes and essences 40 px; 128-colour PNG or lossless WebP) by
+  crates/valtrix-app/examples/pack_icons.rs.
+- Passive tree sprite sheets (skills.webp, frame.webp): unchanged from Path of Building
+  Community (PoE 2), src/TreeData/1_0/, commit 01b8050f86f9bb5ec4680b0e27106b343ed95b48
+  (code MIT, (c) 2016 David Gowor); sprite rectangles in crates/valtrix-build/data/tree.json.
+
+Valtrix is not affiliated with or endorsed by Grinding Gear Games. The art is removed on
+request: open an issue at https://github.com/dvxzr/poe2-valtrix.

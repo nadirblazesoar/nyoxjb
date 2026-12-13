@@ -1,0 +1,64 @@
+[
+  {
+    "html_url": "https://github.com/dvxzr/poe2-valtrix/releases/tag/v0.3.0",
+    "tag_name": "v0.3.0",
+    "name": "Draft 0.3.0",
+    "draft": true,
+    "prerelease": false,
+    "published_at": null,
+    "assets": [],
+    "body": "draft"
+  },
+  {
+    "html_url": "https://github.com/dvxzr/poe2-valtrix/releases/tag/v0.3.0-beta.1",
+    "tag_name": "v0.3.0-beta.1",
+    "name": "  ",
+    "draft": false,
+    "prerelease": true,
+    "published_at": "2027-02-01T12:00:00Z",
+    "assets": [
+      {
+        "name": "valtrix.exe",
+        "size": 20000000,
+        "browser_download_url": "https://github.com/dvxzr/poe2-valtrix/releases/download/v0.3.0-beta.1/valtrix.exe"
+      }
+    ],
+    "body": "Beta build"
+  },
+  {
+    "html_url": "https://github.com/dvxzr/poe2-valtrix/releases/tag/nightly",
+    "tag_name": "nightly",
+    "name": "Nightly",
+    "draft": false,
+    "prerelease": false,
+    "published_at": "2027-02-02T12:00:00Z",
+    "assets": [],
+    "body": null
+  },
+  {
+    "html_url": "https://github.com/dvxzr/poe2-valtrix/releases/tag/v0.2.1",
+    "tag_name": "v0.2.1",
+    "name": "Valtrix 0.2.1",
+    "draft": false,
+    "prerelease": false,
+    "published_at": "2027-01-20T08:00:00Z",
+    "assets": [
+      {
+        "name": "valtrix-0.2.1-windows-x64.zip",
+        "size": 9500000,
+        "browser_download_url": "https://github.com/dvxzr/poe2-valtrix/releases/download/v0.2.1/valtrix-0.2.1-windows-x64.zip"
+      }
+    ],
+    "body": "Fixes"
+  },
+  {
+    "html_url": "https://github.com/dvxzr/poe2-valtrix/releases/tag/v0.2.0",
+    "tag_name": "v0.2.0",
+    "name": "Valtrix 0.2.0",
+    "draft": false,
+    "prerelease": false,
+    "published_at": "2027-01-15T10:02:11Z",
+    "assets": [],
+    "body": ""
+  }
+]

@@ -1,0 +1,2333 @@
+{
+ "result": [
+  {
+   "id": "b139f2851e7f53b6c1cc477970c3012efafdaa093a88bdd2b978df7ce084d51e",
+   "listing": {
+    "method": "psapi",
+    "indexed": "2026-12-17T09:30:05Z",
+    "price": {
+     "type": "~b/o",
+     "amount": 1,
+     "currency": "transmute"
+    },
+    "fee": 3354,
+    "account": {
+     "name": "seller0#1000",
+     "online": null
+    }
+   },
+   "item": {
+    "realm": "poe2",
+    "verified": true,
+    "w": 2,
+    "h": 4,
+    "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvV2VhcG9ucy9Ud29IYW5kV2VhcG9ucy9Cb3dzL0Jhc2V0eXBlcy9Cb3cwOSIsInciOjIsImgiOjQsInNjYWxlIjoxLCJyZWFsbSI6InBvZTIifV0/e62ea7f094/Bow09.png",
+    "league": "Conquerors of Wraeclast",
+    "id": "b139f2851e7f53b6c1cc477970c3012efafdaa093a88bdd2b978df7ce084d51e",
+    "name": "",
+    "typeLine": "Artillery Bow of Surplus",
+    "baseType": "Artillery Bow",
+    "rarity": "Magic",
+    "ilvl": 47,
+    "identified": true,
+    "properties": [
+     {
+      "name": "[Bow]",
+      "values": [],
+      "displayMode": 0,
+      "type": 109
+     },
+     {
+      "name": "[Physical] Damage",
+      "values": [
+       [
+        "31-57",
+        0
+       ]
+      ],
+      "displayMode": 0,
+      "type": 9
+     },
+     {
+      "name": "[Critical|Critical Hit] Chance",
+      "values": [
+       [
+        "5.00%",
+        0
+       ]
+      ],
+      "displayMode": 0,
+      "type": 12
+     },
+     {
+      "name": "Attacks per Second",
+      "values": [
+       [
+        "1.15",
+        0
+       ]
+      ],
+      "displayMode": 0,
+      "type": 13
+     }
+    ],
+    "requirements": [
+     {
+      "name": "Level",
+      "values": [
+       [
+        "45",
+        0
+       ]
+      ],
+      "displayMode": 0,
+      "type": 62
+     },
+     {
+      "name": "[Dexterity|Dex]",
+      "values": [
+       [
+        "80",
+        0
+       ]
+      ],
+      "displayMode": 1,
+      "type": 64
+     }
+    ],
+    "implicitMods": [
+     {
+      "description": "Bow [Rain] Skills fire 50% increased number of [Projectile|Projectiles]",
+      "domain": "implicit",
+      "hash": "stat.implicit.stat_625824234",
+      "mods": [
+       {
+        "magnitudes": [
+         {
+          "min": "50",
+          "max": "50"
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "explicitMods": [
+     {
+      "description": "Bow [Attack|Attacks] have +25% [Surpassing] chance to fire an additional [Projectile]",
+      "domain": "explicit",
+      "hash": "stat.explicit.stat_2463230181",
+      "mods": [
+       {
+        "name": "of Surplus",
+        "tier": "S4",
+        "level": 46,
+        "magnitudes": [
+         {
+          "min": "25",
+          "max": "50"
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "frameType": 1,
+    "frameTypeId": "Magic",
+    "extended": {
+     "dps": 60.37,
+     "pdps": 60.37,
+     "edps": 0,
+     "dps_aug": true,
+     "pdps_aug": true,
+     "hashes": {
+      "explicit": [
+       [
+        "explicit.stat_2463230181",
+        [
+         0
+        ]
+       ]
+      ],
+      "implicit": [
+       [
+        "implicit.stat_625824234",
+        [
+         0
+        ]
+       ]
+      ]
+     }
+    }
+   }
+  },
+  {
+   "id": "76628de686ced7efa00de21340a2980e23188f4b996abde31b0f2ce119fa1cfe",
+   "listing": {
+    "method": "psapi",
+    "indexed": "2026-12-16T23:09:41Z",
+    "price": {
+     "type": "~b/o",
+     "amount": 2,
+     "currency": "transmute"
+    },
+    "fee": 11876,
+    "account": {
+     "name": "seller1#1001",
+     "online": null
+    }
+   },
+   "item": {
+    "realm": "poe2",
+    "verified": true,
+    "w": 2,
+    "h": 4,
+    "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvV2VhcG9ucy9Ud29IYW5kV2VhcG9ucy9Cb3dzL0Jhc2V0eXBlcy9Cb3cxMCIsInciOjIsImgiOjQsInNjYWxlIjoxLCJyZWFsbSI6InBvZTIifV0/6fd6621089/Bow10.png",
+    "league": "Conquerors of Wraeclast",
+    "id": "76628de686ced7efa00de21340a2980e23188f4b996abde31b0f2ce119fa1cfe",
+    "name": "Mind Barrage",
+    "typeLine": "Tribal Bow",
+    "baseType": "Tribal Bow",
+    "rarity": "Rare",
+    "ilvl": 51,
+    "identified": true,
+    "properties": [
+     {
+      "name": "[Bow]",
+      "values": [],
+      "displayMode": 0,
+      "type": 109
+     },
+     {
+      "name": "[Physical] Damage",
+      "values": [
+       [
+        "37-55",
+        0
+       ]
+      ],
+      "displayMode": 0,
+      "type": 9
+     },
+     {
+      "name": "Lightning Damage",
+      "values": [
+       [
+        "1-6",
+        6
+       ]
+      ],
+      "displayMode": 0,
+      "type": 10
+     },
+     {
+      "name": "[Critical|Critical Hit] Chance",
+      "values": [
+       [
+        "5.00%",
+        0
+       ]
+      ],
+      "displayMode": 0,
+      "type": 12
+     },
+     {
+      "name": "Attacks per Second",
+      "values": [
+       [
+        "1.15",
+        0
+       ]
+      ],
+      "displayMode": 0,
+      "type": 13
+     }
+    ],
+    "requirements": [
+     {
+      "name": "Level",
+      "values": [
+       [
+        "50",
+        0
+       ]
+      ],
+      "displayMode": 0,
+      "type": 62
+     },
+     {
+      "name": "[Dexterity|Dex]",
+      "values": [
+       [
+        "89",
+        0
+       ]
+      ],
+      "displayMode": 1,
+      "type": 64
+     }
+    ],
+    "implicitMods": [
+     {
+      "description": "Targets can be affected by +1 of your [Poison|Poisons] at the same time",
+      "domain": "implicit",
+      "hash": "stat.implicit.stat_1755296234",
+      "mods": [
+       {
+        "magnitudes": [
+         {
+          "min": "1",
+          "max": "1"
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "explicitMods": [
+     {
+      "description": "Adds 1 to 6 [Lightning|Lightning] Damage",
+      "domain": "explicit",
+      "hash": "stat.explicit.stat_3336890334",
+      "mods": [
+       {
+        "name": "Humming",
+        "tier": "P10",
+        "magnitudes": [
+         {
+          "min": "1",
+          "max": "1"
+         },
+         {
+          "min": "4",
+          "max": "6"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "description": "+107 to [Accuracy|Accuracy] Rating",
+      "domain": "explicit",
+      "hash": "stat.explicit.stat_691932474",
+      "mods": [
+       {
+        "name": "Deliberate",
+        "tier": "P7",
+        "level": 26,
+        "magnitudes": [
+         {
+          "min": "85",
+          "max": "123"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "description": "[LifeLeech|Leeches] 6.4% of [Physical|Physical] Damage as Life",
+      "domain": "explicit",
+      "hash": "stat.explicit.stat_55876295",
+      "mods": [
+       {
+        "name": "of the Locust",
+        "tier": "S4",
+        "level": 21,
+        "magnitudes": [
+         {
+          "min": "6",
+          "max": "6.9"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "description": "[ManaLeech|Leeches] 6.65% of [Physical|Physical] Damage as Mana",
+      "domain": "explicit",
+      "hash": "stat.explicit.stat_669069897",
+      "mods": [
+       {
+        "name": "of the Arid",
+        "tier": "S3",
+        "level": 38,
+        "magnitudes": [
+         {
+          "min": "6",
+          "max": "6.9"
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "frameType": 2,
+    "frameTypeId": "Rare",
+    "extended": {
+     "dps": 67.27,
+     "pdps": 63.25,
+     "edps": 4.02,
+     "dps_aug": true,
+     "pdps_aug": true,
+     "hashes": {
+      "explicit": [
+       [
+        "explicit.stat_3336890334",
+        [
+         0
+        ]
+       ],
+       [
+        "explicit.stat_691932474",
+        [
+         2
+        ]
+       ],
+       [
+        "explicit.stat_55876295",
+        [
+         3
+        ]
+       ],
+       [
+        "explicit.stat_669069897",
+        [
+         1
+        ]
+       ]
+      ],
+      "implicit": [
+       [
+        "implicit.stat_1755296234",
+        [
+         0
+        ]
+       ]
+      ]
+     }
+    }
+   }
+  },
+  {
+   "id": "fe54a900f01f6ffcb6982b5a2036d2f0b722bc7b0a80cebd05d19f1c530ed8e1",
+   "listing": {
+    "method": "psapi",
+    "indexed": "2026-12-17T09:44:29Z",
+    "price": {
+     "type": "~b/o",
+     "amount": 2,
+     "currency": "transmute"
+    },
+    "fee": 15074,
+    "account": {
+     "name": "seller2#1002",
+     "online": null
+    }
+   },
+   "item": {
+    "realm": "poe2",
+    "verified": true,
+    "w": 2,
+    "h": 4,
+    "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvV2VhcG9ucy9Ud29IYW5kV2VhcG9ucy9Cb3dzL0Jhc2V0eXBlcy9Cb3cxMSIsInciOjIsImgiOjQsInNjYWxlIjoxLCJyZWFsbSI6InBvZTIifV0/78341b88c6/Bow11.png",
+    "league": "Conquerors of Wraeclast",
+    "id": "fe54a900f01f6ffcb6982b5a2036d2f0b722bc7b0a80cebd05d19f1c530ed8e1",
+    "name": "Phoenix Stinger",
+    "typeLine": "Double Limb Bow",
+    "baseType": "Double Limb Bow",
+    "rarity": "Rare",
+    "ilvl": 68,
+    "identified": true,
+    "properties": [
+     {
+      "name": "[Bow]",
+      "values": [],
+      "displayMode": 0,
+      "type": 109
+     },
+     {
+      "name": "[Physical] Damage",
+      "values": [
+       [
+        "37-55",
+        0
+       ]
+      ],
+      "displayMode": 0,
+      "type": 9
+     },
+     {
+      "name": "Cold Damage",
+      "values": [
+       [
+        "27-39",
+        5
+       ]
+      ],
+      "displayMode": 0,
+      "type": 10
+     },
+     {
+      "name": "[Critical|Critical Hit] Chance",
+      "values": [
+       [
+        "5.00%",
+        0
+       ]
+      ],
+      "displayMode": 0,
+      "type": 12
+     },
+     {
+      "name": "Attacks per Second",
+      "values": [
+       [
+        "1.15",
+        0
+       ]
+      ],
+      "displayMode": 0,
+      "type": 13
+     }
+    ],
+    "requirements": [
+     {
+      "name": "Level",
+      "values": [
+       [
+        "54",
+        0
+       ]
+      ],
+      "displayMode": 0,
+      "type": 62
+     },
+     {
+      "name": "[Dexterity|Dex]",
+      "values": [
+       [
+        "96",
+        0
+       ]
+      ],
+      "displayMode": 1,
+      "type": 64
+     }
+    ],
+    "implicitMods": [
+     {
+      "description": "[Repeat|Repeatable] [Attack|Attacks] have 20% chance to [Repeat] an additional time",
+      "domain": "implicit",
+      "hash": "stat.implicit.stat_3182919012",
+      "mods": [
+       {
+        "magnitudes": [
+         {
+          "min": "20",
+          "max": "25"
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "explicitMods": [
+     {
+      "description": "Adds 27 to 39 [Cold|Cold] Damage",
+      "domain": "explicit",
+      "hash": "stat.explicit.stat_1037193709",
+      "mods": [
+       {
+        "name": "Frozen",
+        "tier": "P5",
+        "level": 54,
+        "magnitudes": [
+         {
+          "min": "22",
+          "max": "29"
+         },
+         {
+          "min": "34",
+          "max": "44"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "description": "42% increased [ElementalDamage|Elemental] Damage with [Attack|Attacks]",
+      "domain": "explicit",
+      "hash": "stat.explicit.stat_387439868",
+      "mods": [
+       {
+        "name": "Infusing",
+        "tier": "P5",
+        "level": 16,
+        "magnitudes": [
+         {
+          "min": "36",
+          "max": "52"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "description": "+12% to [CriticalDamageBonus|Critical Damage Bonus]",
+      "domain": "explicit",
+      "hash": "stat.explicit.stat_2694482655",
+      "mods": [
+       {
+        "name": "of Anger",
+        "tier": "S5",
+        "level": 21,
+        "magnitudes": [
+         {
+          "min": "12",
+          "max": "13"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "description": "Gain 13 Mana per enemy killed",
+      "domain": "explicit",
+      "hash": "stat.explicit.stat_1368271171",
+      "mods": [
+       {
+        "name": "of Enveloping",
+        "tier": "S5",
+        "level": 34,
+        "magnitudes": [
+         {
+          "min": "10",
+          "max": "14"
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "frameType": 2,
+    "frameTypeId": "Rare",
+    "extended": {
+     "dps": 101.2,
+     "pdps": 63.25,
+     "edps": 37.95,
+     "dps_aug": true,
+     "pdps_aug": true,
+     "hashes": {
+      "explicit": [
+       [
+        "explicit.stat_1037193709",
+        [
+         3
+        ]
+       ],
+       [
+        "explicit.stat_387439868",
+        [
+         0
+        ]
+       ],
+       [
+        "explicit.stat_2694482655",
+        [
+         1
+        ]
+       ],
+       [
+        "explicit.stat_1368271171",
+        [
+         2
+        ]
+       ]
+      ],
+      "implicit": [
+       [
+        "implicit.stat_3182919012",
+        [
+         0
+        ]
+       ]
+      ]
+     }
+    }
+   }
+  },
+  {
+   "id": "e799288fea71e626eece1c3c934a01841a016a32807ab494e30d7d625c5e097a",
+   "listing": {
+    "method": "psapi",
+    "indexed": "2026-12-16T16:14:23Z",
+    "price": {
+     "type": "~b/o",
+     "amount": 2,
+     "currency": "transmute"
+    },
+    "fee": 10919,
+    "account": {
+     "name": "seller3#1003",
+     "online": null
+    }
+   },
+   "item": {
+    "realm": "poe2",
+    "verified": true,
+    "w": 2,
+    "h": 4,
+    "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvV2VhcG9ucy9Ud29IYW5kV2VhcG9ucy9Cb3dzL0Jhc2V0eXBlcy9Cb3cxMSIsInciOjIsImgiOjQsInNjYWxlIjoxLCJyZWFsbSI6InBvZTIifV0/78341b88c6/Bow11.png",
+    "league": "Conquerors of Wraeclast",
+    "id": "e799288fea71e626eece1c3c934a01841a016a32807ab494e30d7d625c5e097a",
+    "sockets": [
+     {
+      "group": 0,
+      "type": "rune"
+     }
+    ],
+    "name": "Rune Song",
+    "typeLine": "Double Limb Bow",
+    "baseType": "Double Limb Bow",
+    "rarity": "Rare",
+    "ilvl": 55,
+    "identified": true,
+    "properties": [
+     {
+      "name": "[Bow]",
+      "values": [],
+      "displayMode": 0,
+      "type": 109
+     },
+     {
+      "name": "[Physical] Damage",
+      "values": [
+       [
+        "37-55",
+        0
+       ]
+      ],
+      "displayMode": 0,
+      "type": 9
+     },
+     {
+      "name": "Fire Damage",
+      "values": [
+       [
+        "1-4",
+        4
+       ]
+      ],
+      "displayMode": 0,
+      "type": 10
+     },
+     {
+      "name": "[Critical|Critical Hit] Chance",
+      "values": [
+       [
+        "5.60%",
+        1
+       ]
+      ],
+      "displayMode": 0,
+      "type": 12
+     },
+     {
+      "name": "Attacks per Second",
+      "values": [
+       [
+        "1.15",
+        0
+       ]
+      ],
+      "displayMode": 0,
+      "type": 13
+     }
+    ],
+    "requirements": [
+     {
+      "name": "Level",
+      "values": [
+       [
+        "54",
+        0
+       ]
+      ],
+      "displayMode": 0,
+      "type": 62
+     },
+     {
+      "name": "[Dexterity|Dex]",
+      "values": [
+       [
+        "96",
+        0
+       ]
+      ],
+      "displayMode": 1,
+      "type": 64
+     }
+    ],
+    "implicitMods": [
+     {
+      "description": "[Repeat|Repeatable] [Attack|Attacks] have 21% chance to [Repeat] an additional time",
+      "domain": "implicit",
+      "hash": "stat.implicit.stat_3182919012",
+      "mods": [
+       {
+        "magnitudes": [
+         {
+          "min": "20",
+          "max": "25"
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "explicitMods": [
+     {
+      "description": "Adds 1 to 4 [Fire|Fire] Damage",
+      "domain": "explicit",
+      "hash": "stat.explicit.stat_709508406",
+      "mods": [
+       {
+        "name": "Heated",
+        "tier": "P10",
+        "magnitudes": [
+         {
+          "min": "1",
+          "max": "2"
+         },
+         {
+          "min": "3",
+          "max": "5"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "description": "+12 to [Dexterity|Dexterity]",
+      "domain": "explicit",
+      "hash": "stat.explicit.stat_3261801346",
+      "mods": [
+       {
+        "name": "of the Lynx",
+        "tier": "S7",
+        "level": 11,
+        "magnitudes": [
+         {
+          "min": "9",
+          "max": "12"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "description": "[ManaLeech|Leeches] 5.77% of [Physical|Physical] Damage as Mana",
+      "domain": "explicit",
+      "hash": "stat.explicit.stat_669069897",
+      "mods": [
+       {
+        "name": "of the Parched",
+        "tier": "S4",
+        "level": 21,
+        "magnitudes": [
+         {
+          "min": "5",
+          "max": "5.9"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "description": "12% increased [Critical|Critical Hit] Chance",
+      "domain": "explicit",
+      "hash": "stat.explicit.stat_2375316951",
+      "mods": [
+       {
+        "name": "of Menace",
+        "tier": "S6",
+        "magnitudes": [
+         {
+          "min": "10",
+          "max": "16"
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "frameType": 2,
+    "frameTypeId": "Rare",
+    "socketedItems": [],
+    "extended": {
+     "dps": 66.13,
+     "pdps": 63.25,
+     "edps": 2.88,
+     "dps_aug": true,
+     "pdps_aug": true,
+     "hashes": {
+      "explicit": [
+       [
+        "explicit.stat_709508406",
+        [
+         3
+        ]
+       ],
+       [
+        "explicit.stat_3261801346",
+        [
+         0
+        ]
+       ],
+       [
+        "explicit.stat_669069897",
+        [
+         1
+        ]
+       ],
+       [
+        "explicit.stat_2375316951",
+        [
+         2
+        ]
+       ]
+      ],
+      "implicit": [
+       [
+        "implicit.stat_3182919012",
+        [
+         0
+        ]
+       ]
+      ]
+     }
+    }
+   }
+  },
+  {
+   "id": "9586de882c46386a394ee1f7e9b47de555f7426ffd3f82a15b6084125776805f",
+   "listing": {
+    "method": "psapi",
+    "indexed": "2026-12-17T00:22:28Z",
+    "price": {
+     "type": "~b/o",
+     "amount": 2,
+     "currency": "transmute"
+    },
+    "fee": 11433,
+    "account": {
+     "name": "seller4#1004",
+     "online": null
+    }
+   },
+   "item": {
+    "realm": "poe2",
+    "verified": true,
+    "w": 2,
+    "h": 4,
+    "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvV2VhcG9ucy9Ud29IYW5kV2VhcG9ucy9Cb3dzL0Jhc2V0eXBlcy9Cb3cxMCIsInciOjIsImgiOjQsInNjYWxlIjoxLCJyZWFsbSI6InBvZTIifV0/6fd6621089/Bow10.png",
+    "league": "Conquerors of Wraeclast",
+    "id": "9586de882c46386a394ee1f7e9b47de555f7426ffd3f82a15b6084125776805f",
+    "name": "Skull Barrage",
+    "typeLine": "Tribal Bow",
+    "baseType": "Tribal Bow",
+    "rarity": "Rare",
+    "ilvl": 55,
+    "identified": true,
+    "properties": [
+     {
+      "name": "[Bow]",
+      "values": [],
+      "displayMode": 0,
+      "type": 109
+     },
+     {
+      "name": "[Physical] Damage",
+      "values": [
+       [
+        "37-55",
+        0
+       ]
+      ],
+      "displayMode": 0,
+      "type": 9
+     },
+     {
+      "name": "Fire Damage",
+      "values": [
+       [
+        "15-22",
+        4
+       ]
+      ],
+      "displayMode": 0,
+      "type": 10
+     },
+     {
+      "name": "[Critical|Critical Hit] Chance",
+      "values": [
+       [
+        "5.00%",
+        0
+       ]
+      ],
+      "displayMode": 0,
+      "type": 12
+     },
+     {
+      "name": "Attacks per Second",
+      "values": [
+       [
+        "1.15",
+        0
+       ]
+      ],
+      "displayMode": 0,
+      "type": 13
+     }
+    ],
+    "requirements": [
+     {
+      "name": "Level",
+      "values": [
+       [
+        "50",
+        0
+       ]
+      ],
+      "displayMode": 0,
+      "type": 62
+     },
+     {
+      "name": "[Dexterity|Dex]",
+      "values": [
+       [
+        "89",
+        0
+       ]
+      ],
+      "displayMode": 1,
+      "type": 64
+     }
+    ],
+    "implicitMods": [
+     {
+      "description": "Targets can be affected by +1 of your [Poison|Poisons] at the same time",
+      "domain": "implicit",
+      "hash": "stat.implicit.stat_1755296234",
+      "mods": [
+       {
+        "magnitudes": [
+         {
+          "min": "1",
+          "max": "1"
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "explicitMods": [
+     {
+      "description": "Adds 15 to 22 [Fire|Fire] Damage",
+      "domain": "explicit",
+      "hash": "stat.explicit.stat_709508406",
+      "mods": [
+       {
+        "name": "Burning",
+        "tier": "P7",
+        "level": 33,
+        "magnitudes": [
+         {
+          "min": "13",
+          "max": "19"
+         },
+         {
+          "min": "21",
+          "max": "29"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "description": "[LifeLeech|Leeches] 6.53% of [Physical|Physical] Damage as Life",
+      "domain": "explicit",
+      "hash": "stat.explicit.stat_55876295",
+      "mods": [
+       {
+        "name": "of the Locust",
+        "tier": "S4",
+        "level": 21,
+        "magnitudes": [
+         {
+          "min": "6",
+          "max": "6.9"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "description": "Grants 2 Life per Enemy [Hit]",
+      "domain": "explicit",
+      "hash": "stat.explicit.stat_821021828",
+      "mods": [
+       {
+        "name": "of Rejuvenation",
+        "tier": "S4",
+        "level": 8,
+        "magnitudes": [
+         {
+          "min": "2",
+          "max": "2"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "description": "Gain 12 Mana per enemy killed",
+      "domain": "explicit",
+      "hash": "stat.explicit.stat_1368271171",
+      "mods": [
+       {
+        "name": "of Enveloping",
+        "tier": "S5",
+        "level": 34,
+        "magnitudes": [
+         {
+          "min": "10",
+          "max": "14"
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "frameType": 2,
+    "frameTypeId": "Rare",
+    "extended": {
+     "dps": 84.52,
+     "pdps": 63.25,
+     "edps": 21.28,
+     "dps_aug": true,
+     "pdps_aug": true,
+     "hashes": {
+      "explicit": [
+       [
+        "explicit.stat_709508406",
+        [
+         3
+        ]
+       ],
+       [
+        "explicit.stat_55876295",
+        [
+         1
+        ]
+       ],
+       [
+        "explicit.stat_821021828",
+        [
+         2
+        ]
+       ],
+       [
+        "explicit.stat_1368271171",
+        [
+         0
+        ]
+       ]
+      ],
+      "implicit": [
+       [
+        "implicit.stat_1755296234",
+        [
+         0
+        ]
+       ]
+      ]
+     }
+    }
+   }
+  },
+  {
+   "id": "092f68626f9c10b552397bd173cd425ef16a6abfe071cd56e9994ea2f8cfe1b8",
+   "listing": {
+    "method": "psapi",
+    "indexed": "2026-12-16T16:43:49Z",
+    "price": {
+     "type": "~b/o",
+     "amount": 3,
+     "currency": "transmute"
+    },
+    "fee": 2894,
+    "account": {
+     "name": "seller5#1005",
+     "online": null
+    }
+   },
+   "item": {
+    "realm": "poe2",
+    "verified": true,
+    "w": 2,
+    "h": 4,
+    "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvV2VhcG9ucy9Ud29IYW5kV2VhcG9ucy9Cb3dzL0Jhc2V0eXBlcy9Cb3cxMCIsInciOjIsImgiOjQsInNjYWxlIjoxLCJyZWFsbSI6InBvZTIifV0/6fd6621089/Bow10.png",
+    "league": "Conquerors of Wraeclast",
+    "id": "092f68626f9c10b552397bd173cd425ef16a6abfe071cd56e9994ea2f8cfe1b8",
+    "name": "",
+    "typeLine": "Tribal Bow of Regrowth",
+    "baseType": "Tribal Bow",
+    "rarity": "Magic",
+    "ilvl": 53,
+    "identified": true,
+    "properties": [
+     {
+      "name": "[Bow]",
+      "values": [],
+      "displayMode": 0,
+      "type": 109
+     },
+     {
+      "name": "[Physical] Damage",
+      "values": [
+       [
+        "37-55",
+        0
+       ]
+      ],
+      "displayMode": 0,
+      "type": 9
+     },
+     {
+      "name": "[Critical|Critical Hit] Chance",
+      "values": [
+       [
+        "5.00%",
+        0
+       ]
+      ],
+      "displayMode": 0,
+      "type": 12
+     },
+     {
+      "name": "Attacks per Second",
+      "values": [
+       [
+        "1.15",
+        0
+       ]
+      ],
+      "displayMode": 0,
+      "type": 13
+     }
+    ],
+    "requirements": [
+     {
+      "name": "Level",
+      "values": [
+       [
+        "50",
+        0
+       ]
+      ],
+      "displayMode": 0,
+      "type": 62
+     },
+     {
+      "name": "[Dexterity|Dex]",
+      "values": [
+       [
+        "89",
+        0
+       ]
+      ],
+      "displayMode": 1,
+      "type": 64
+     }
+    ],
+    "implicitMods": [
+     {
+      "description": "Targets can be affected by +1 of your [Poison|Poisons] at the same time",
+      "domain": "implicit",
+      "hash": "stat.implicit.stat_1755296234",
+      "mods": [
+       {
+        "magnitudes": [
+         {
+          "min": "1",
+          "max": "1"
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "explicitMods": [
+     {
+      "description": "Grants 4 Life per Enemy [Hit]",
+      "domain": "explicit",
+      "hash": "stat.explicit.stat_821021828",
+      "mods": [
+       {
+        "name": "of Regrowth",
+        "tier": "S2",
+        "level": 30,
+        "magnitudes": [
+         {
+          "min": "4",
+          "max": "4"
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "frameType": 1,
+    "frameTypeId": "Magic",
+    "extended": {
+     "dps": 63.25,
+     "pdps": 63.25,
+     "edps": 0,
+     "dps_aug": true,
+     "pdps_aug": true,
+     "hashes": {
+      "explicit": [
+       [
+        "explicit.stat_821021828",
+        [
+         0
+        ]
+       ]
+      ],
+      "implicit": [
+       [
+        "implicit.stat_1755296234",
+        [
+         0
+        ]
+       ]
+      ]
+     }
+    }
+   }
+  },
+  {
+   "id": "eabe56089533ee2dc63279ae91a0fd0020ac1154b33f2608e4ca7a87755716fd",
+   "listing": {
+    "method": "psapi",
+    "indexed": "2026-12-16T15:03:45Z",
+    "price": {
+     "type": "~b/o",
+     "amount": 3,
+     "currency": "aug"
+    },
+    "fee": 12057,
+    "account": {
+     "name": "seller6#1006",
+     "online": null
+    }
+   },
+   "item": {
+    "realm": "poe2",
+    "verified": true,
+    "w": 2,
+    "h": 4,
+    "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvV2VhcG9ucy9Ud29IYW5kV2VhcG9ucy9Cb3dzL0Jhc2V0eXBlcy9Cb3cxMCIsInciOjIsImgiOjQsInNjYWxlIjoxLCJyZWFsbSI6InBvZTIifV0/6fd6621089/Bow10.png",
+    "league": "Conquerors of Wraeclast",
+    "id": "eabe56089533ee2dc63279ae91a0fd0020ac1154b33f2608e4ca7a87755716fd",
+    "name": "Dragon Bane",
+    "typeLine": "Tribal Bow",
+    "baseType": "Tribal Bow",
+    "rarity": "Rare",
+    "ilvl": 56,
+    "identified": true,
+    "properties": [
+     {
+      "name": "[Bow]",
+      "values": [],
+      "displayMode": 0,
+      "type": 109
+     },
+     {
+      "name": "[Physical] Damage",
+      "values": [
+       [
+        "37-55",
+        0
+       ]
+      ],
+      "displayMode": 0,
+      "type": 9
+     },
+     {
+      "name": "[ElementalDamage|Elemental] Damage",
+      "values": [
+       [
+        "2-3",
+        5
+       ],
+       [
+        "1-23",
+        6
+       ]
+      ],
+      "displayMode": 0,
+      "type": 10
+     },
+     {
+      "name": "[Critical|Critical Hit] Chance",
+      "values": [
+       [
+        "5.00%",
+        0
+       ]
+      ],
+      "displayMode": 0,
+      "type": 12
+     },
+     {
+      "name": "Attacks per Second",
+      "values": [
+       [
+        "1.15",
+        0
+       ]
+      ],
+      "displayMode": 0,
+      "type": 13
+     }
+    ],
+    "requirements": [
+     {
+      "name": "Level",
+      "values": [
+       [
+        "50",
+        0
+       ]
+      ],
+      "displayMode": 0,
+      "type": 62
+     },
+     {
+      "name": "[Dexterity|Dex]",
+      "values": [
+       [
+        "89",
+        0
+       ]
+      ],
+      "displayMode": 1,
+      "type": 64
+     }
+    ],
+    "implicitMods": [
+     {
+      "description": "Targets can be affected by +1 of your [Poison|Poisons] at the same time",
+      "domain": "implicit",
+      "hash": "stat.implicit.stat_1755296234",
+      "mods": [
+       {
+        "magnitudes": [
+         {
+          "min": "1",
+          "max": "1"
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "explicitMods": [
+     {
+      "description": "Adds 2 to 3 [Cold|Cold] Damage",
+      "domain": "explicit",
+      "hash": "stat.explicit.stat_1037193709",
+      "mods": [
+       {
+        "name": "Frosted",
+        "tier": "P10",
+        "magnitudes": [
+         {
+          "min": "1",
+          "max": "2"
+         },
+         {
+          "min": "3",
+          "max": "4"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "description": "Adds 1 to 23 [Lightning|Lightning] Damage",
+      "domain": "explicit",
+      "hash": "stat.explicit.stat_3336890334",
+      "mods": [
+       {
+        "name": "Snapping",
+        "tier": "P8",
+        "level": 16,
+        "magnitudes": [
+         {
+          "min": "1",
+          "max": "2"
+         },
+         {
+          "min": "20",
+          "max": "30"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "description": "+163 to [Accuracy|Accuracy] Rating",
+      "domain": "explicit",
+      "hash": "stat.explicit.stat_691932474",
+      "mods": [
+       {
+        "name": "Consistent",
+        "tier": "P6",
+        "level": 36,
+        "magnitudes": [
+         {
+          "min": "124",
+          "max": "167"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "description": "10% reduced Movement Speed Penalty from using Skills while moving",
+      "domain": "explicit",
+      "hash": "stat.explicit.stat_2590797182",
+      "mods": [
+       {
+        "name": "of Unencumbrance",
+        "tier": "S1",
+        "level": 55,
+        "magnitudes": [
+         {
+          "min": "-20",
+          "max": "-10"
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "frameType": 2,
+    "frameTypeId": "Rare",
+    "extended": {
+     "dps": 79.93,
+     "pdps": 63.25,
+     "edps": 16.67,
+     "dps_aug": true,
+     "pdps_aug": true,
+     "hashes": {
+      "explicit": [
+       [
+        "explicit.stat_1037193709",
+        [
+         0
+        ]
+       ],
+       [
+        "explicit.stat_3336890334",
+        [
+         3
+        ]
+       ],
+       [
+        "explicit.stat_691932474",
+        [
+         2
+        ]
+       ],
+       [
+        "explicit.stat_2590797182",
+        [
+         1
+        ]
+       ]
+      ],
+      "implicit": [
+       [
+        "implicit.stat_1755296234",
+        [
+         0
+        ]
+       ]
+      ]
+     }
+    }
+   }
+  },
+  {
+   "id": "4f16330bf6530eaf422f0a8f87e17acf2d423be8dccc45ca2ca3e379c422cc3e",
+   "listing": {
+    "method": "psapi",
+    "indexed": "2026-12-17T09:54:11Z",
+    "price": {
+     "type": "~b/o",
+     "amount": 3,
+     "currency": "aug"
+    },
+    "fee": 13952,
+    "account": {
+     "name": "seller7#1007",
+     "online": null
+    }
+   },
+   "item": {
+    "realm": "poe2",
+    "verified": true,
+    "w": 2,
+    "h": 4,
+    "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvV2VhcG9ucy9Ud29IYW5kV2VhcG9ucy9Cb3dzL0Jhc2V0eXBlcy9Cb3cxMCIsInciOjIsImgiOjQsInNjYWxlIjoxLCJyZWFsbSI6InBvZTIifV0/6fd6621089/Bow10.png",
+    "league": "Conquerors of Wraeclast",
+    "id": "4f16330bf6530eaf422f0a8f87e17acf2d423be8dccc45ca2ca3e379c422cc3e",
+    "name": "Kraken Bane",
+    "typeLine": "Tribal Bow",
+    "baseType": "Tribal Bow",
+    "rarity": "Rare",
+    "ilvl": 53,
+    "identified": true,
+    "properties": [
+     {
+      "name": "[Bow]",
+      "values": [],
+      "displayMode": 0,
+      "type": 109
+     },
+     {
+      "name": "[Physical] Damage",
+      "values": [
+       [
+        "46-68",
+        1
+       ]
+      ],
+      "displayMode": 0,
+      "type": 9
+     },
+     {
+      "name": "Fire Damage",
+      "values": [
+       [
+        "9-16",
+        4
+       ]
+      ],
+      "displayMode": 0,
+      "type": 10
+     },
+     {
+      "name": "[Critical|Critical Hit] Chance",
+      "values": [
+       [
+        "5.80%",
+        1
+       ]
+      ],
+      "displayMode": 0,
+      "type": 12
+     },
+     {
+      "name": "Attacks per Second",
+      "values": [
+       [
+        "1.32",
+        1
+       ]
+      ],
+      "displayMode": 0,
+      "type": 13
+     }
+    ],
+    "requirements": [
+     {
+      "name": "Level",
+      "values": [
+       [
+        "50",
+        0
+       ]
+      ],
+      "displayMode": 0,
+      "type": 62
+     },
+     {
+      "name": "[Dexterity|Dex]",
+      "values": [
+       [
+        "89",
+        0
+       ]
+      ],
+      "displayMode": 1,
+      "type": 64
+     }
+    ],
+    "implicitMods": [
+     {
+      "description": "Targets can be affected by +1 of your [Poison|Poisons] at the same time",
+      "domain": "implicit",
+      "hash": "stat.implicit.stat_1755296234",
+      "mods": [
+       {
+        "magnitudes": [
+         {
+          "min": "1",
+          "max": "1"
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "explicitMods": [
+     {
+      "description": "24% increased [Physical] Damage",
+      "domain": "explicit",
+      "hash": "stat.explicit.stat_1509134228",
+      "mods": [
+       {
+        "name": "Journeyman's",
+        "tier": "P7",
+        "level": 14,
+        "magnitudes": [
+         {
+          "min": "20",
+          "max": "24"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "description": "Adds 9 to 16 [Fire|Fire] Damage",
+      "domain": "explicit",
+      "hash": "stat.explicit.stat_709508406",
+      "mods": [
+       {
+        "name": "Smoking",
+        "tier": "P8",
+        "level": 16,
+        "magnitudes": [
+         {
+          "min": "7",
+          "max": "11"
+         },
+         {
+          "min": "13",
+          "max": "19"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "description": "+34 to [Accuracy|Accuracy] Rating",
+      "domain": "explicit",
+      "hash": "stat.explicit.stat_691932474",
+      "mods": [
+       {
+        "name": "Journeyman's",
+        "tier": "P7",
+        "level": 14,
+        "magnitudes": [
+         {
+          "min": "21",
+          "max": "46"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "description": "62% increased [ElementalDamage|Elemental] Damage with [Attack|Attacks]",
+      "domain": "explicit",
+      "hash": "stat.explicit.stat_387439868",
+      "mods": [
+       {
+        "name": "Empowering",
+        "tier": "P4",
+        "level": 33,
+        "magnitudes": [
+         {
+          "min": "53",
+          "max": "62"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "description": "15% increased [Attack] Speed",
+      "domain": "explicit",
+      "hash": "stat.explicit.stat_210067635",
+      "mods": [
+       {
+        "name": "of Renown",
+        "tier": "S2",
+        "level": 30,
+        "magnitudes": [
+         {
+          "min": "14",
+          "max": "16"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "description": "16% increased [Critical|Critical Hit] Chance",
+      "domain": "explicit",
+      "hash": "stat.explicit.stat_2375316951",
+      "mods": [
+       {
+        "name": "of Menace",
+        "tier": "S6",
+        "magnitudes": [
+         {
+          "min": "10",
+          "max": "16"
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "frameType": 2,
+    "frameTypeId": "Rare",
+    "extended": {
+     "dps": 106.92,
+     "pdps": 90.42,
+     "edps": 16.5,
+     "dps_aug": true,
+     "pdps_aug": true,
+     "hashes": {
+      "explicit": [
+       [
+        "explicit.stat_1509134228",
+        [
+         1
+        ]
+       ],
+       [
+        "explicit.stat_709508406",
+        [
+         0
+        ]
+       ],
+       [
+        "explicit.stat_691932474",
+        [
+         1
+        ]
+       ],
+       [
+        "explicit.stat_387439868",
+        [
+         2
+        ]
+       ],
+       [
+        "explicit.stat_210067635",
+        [
+         3
+        ]
+       ],
+       [
+        "explicit.stat_2375316951",
+        [
+         4
+        ]
+       ]
+      ],
+      "implicit": [
+       [
+        "implicit.stat_1755296234",
+        [
+         0
+        ]
+       ]
+      ]
+     }
+    }
+   }
+  },
+  {
+   "id": "a69c921595772c746800d5d35703c957b14987d211c6215fe079a5f2b8b54546",
+   "listing": {
+    "method": "psapi",
+    "indexed": "2026-12-17T09:08:18Z",
+    "price": {
+     "type": "~b/o",
+     "amount": 4,
+     "currency": "transmute"
+    },
+    "fee": 5273,
+    "account": {
+     "name": "seller8#1008",
+     "online": null
+    }
+   },
+   "item": {
+    "realm": "poe2",
+    "verified": true,
+    "w": 2,
+    "h": 4,
+    "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvV2VhcG9ucy9Ud29IYW5kV2VhcG9ucy9Cb3dzL0Jhc2V0eXBlcy9Cb3cwOCIsInciOjIsImgiOjQsInNjYWxlIjoxLCJyZWFsbSI6InBvZTIifV0/90f84002ea/Bow08.png",
+    "league": "Conquerors of Wraeclast",
+    "id": "a69c921595772c746800d5d35703c957b14987d211c6215fe079a5f2b8b54546",
+    "name": "Dread Stinger",
+    "typeLine": "Zealot Bow",
+    "baseType": "Zealot Bow",
+    "rarity": "Rare",
+    "ilvl": 43,
+    "identified": true,
+    "properties": [
+     {
+      "name": "[Bow]",
+      "values": [],
+      "displayMode": 0,
+      "type": 109
+     },
+     {
+      "name": "[Physical] Damage",
+      "values": [
+       [
+        "42-64",
+        1
+       ]
+      ],
+      "displayMode": 0,
+      "type": 9
+     },
+     {
+      "name": "Fire Damage",
+      "values": [
+       [
+        "9-18",
+        4
+       ]
+      ],
+      "displayMode": 0,
+      "type": 10
+     },
+     {
+      "name": "[Critical|Critical Hit] Chance",
+      "values": [
+       [
+        "5.00%",
+        0
+       ]
+      ],
+      "displayMode": 0,
+      "type": 12
+     },
+     {
+      "name": "Attacks per Second",
+      "values": [
+       [
+        "1.20",
+        0
+       ]
+      ],
+      "displayMode": 0,
+      "type": 13
+     }
+    ],
+    "requirements": [
+     {
+      "name": "Level",
+      "values": [
+       [
+        "39",
+        0
+       ]
+      ],
+      "displayMode": 0,
+      "type": 62
+     },
+     {
+      "name": "[Dexterity|Dex]",
+      "values": [
+       [
+        "70",
+        0
+       ]
+      ],
+      "displayMode": 1,
+      "type": 64
+     }
+    ],
+    "explicitMods": [
+     {
+      "description": "37% increased [Physical] Damage",
+      "domain": "explicit",
+      "hash": "stat.explicit.stat_1509134228",
+      "mods": [
+       {
+        "name": "Mercenary's",
+        "tier": "P5",
+        "level": 38,
+        "magnitudes": [
+         {
+          "min": "35",
+          "max": "44"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "description": "Adds 9 to 18 [Fire|Fire] Damage",
+      "domain": "explicit",
+      "hash": "stat.explicit.stat_709508406",
+      "mods": [
+       {
+        "name": "Smoking",
+        "tier": "P8",
+        "level": 16,
+        "magnitudes": [
+         {
+          "min": "7",
+          "max": "11"
+         },
+         {
+          "min": "13",
+          "max": "19"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "description": "+78 to [Accuracy|Accuracy] Rating",
+      "domain": "explicit",
+      "hash": "stat.explicit.stat_691932474",
+      "mods": [
+       {
+        "name": "Mercenary's",
+        "tier": "P5",
+        "level": 38,
+        "magnitudes": [
+         {
+          "min": "73",
+          "max": "97"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "description": "26% increased [ElementalDamage|Elemental] Damage with [Attack|Attacks]",
+      "domain": "explicit",
+      "hash": "stat.explicit.stat_387439868",
+      "mods": [
+       {
+        "name": "Catalysing",
+        "tier": "P6",
+        "level": 4,
+        "magnitudes": [
+         {
+          "min": "19",
+          "max": "35"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "description": "+8 to [Dexterity|Dexterity]",
+      "domain": "explicit",
+      "hash": "stat.explicit.stat_3261801346",
+      "mods": [
+       {
+        "name": "of the Mongoose",
+        "tier": "S8",
+        "magnitudes": [
+         {
+          "min": "5",
+          "max": "8"
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "frameType": 2,
+    "frameTypeId": "Rare",
+    "extended": {
+     "dps": 93,
+     "pdps": 76.8,
+     "edps": 16.2,
+     "dps_aug": true,
+     "pdps_aug": true,
+     "hashes": {
+      "explicit": [
+       [
+        "explicit.stat_1509134228",
+        [
+         2
+        ]
+       ],
+       [
+        "explicit.stat_709508406",
+        [
+         1
+        ]
+       ],
+       [
+        "explicit.stat_691932474",
+        [
+         2
+        ]
+       ],
+       [
+        "explicit.stat_387439868",
+        [
+         3
+        ]
+       ],
+       [
+        "explicit.stat_3261801346",
+        [
+         0
+        ]
+       ]
+      ]
+     }
+    }
+   }
+  },
+  {
+   "id": "276cafdcea1e897712dc60cddb49430ab8c945e856701b4a206fb56adebbda6d",
+   "listing": {
+    "method": "psapi",
+    "indexed": "2026-12-17T02:34:32Z",
+    "price": {
+     "type": "~b/o",
+     "amount": 4,
+     "currency": "transmute"
+    },
+    "fee": 3384,
+    "account": {
+     "name": "seller9#1009",
+     "online": null
+    }
+   },
+   "item": {
+    "realm": "poe2",
+    "verified": true,
+    "w": 2,
+    "h": 4,
+    "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvV2VhcG9ucy9Ud29IYW5kV2VhcG9ucy9Cb3dzL0Jhc2V0eXBlcy9Cb3cxMiIsInciOjIsImgiOjQsInNjYWxlIjoxLCJyZWFsbSI6InBvZTIifV0/758214e1e6/Bow12.png",
+    "league": "Conquerors of Wraeclast",
+    "id": "276cafdcea1e897712dc60cddb49430ab8c945e856701b4a206fb56adebbda6d",
+    "sockets": [
+     {
+      "group": 0,
+      "type": "rune"
+     }
+    ],
+    "name": "",
+    "typeLine": "Arcing Greatbow",
+    "baseType": "Greatbow",
+    "rarity": "Magic",
+    "ilvl": 66,
+    "identified": true,
+    "properties": [
+     {
+      "name": "[Bow]",
+      "values": [],
+      "displayMode": 0,
+      "type": 109
+     },
+     {
+      "name": "[Physical] Damage",
+      "values": [
+       [
+        "33-68",
+        0
+       ]
+      ],
+      "displayMode": 0,
+      "type": 9
+     },
+     {
+      "name": "Lightning Damage",
+      "values": [
+       [
+        "3-69",
+        6
+       ]
+      ],
+      "displayMode": 0,
+      "type": 10
+     },
+     {
+      "name": "[Critical|Critical Hit] Chance",
+      "values": [
+       [
+        "6.50%",
+        0
+       ]
+      ],
+      "displayMode": 0,
+      "type": 12
+     },
+     {
+      "name": "Attacks per Second",
+      "values": [
+       [
+        "1.10",
+        0
+       ]
+      ],
+      "displayMode": 0,
+      "type": 13
+     }
+    ],
+    "requirements": [
+     {
+      "name": "Level",
+      "values": [
+       [
+        "58",
+        0
+       ]
+      ],
+      "displayMode": 0,
+      "type": 62
+     },
+     {
+      "name": "[Strength|Str]",
+      "values": [
+       [
+        "66",
+        0
+       ]
+      ],
+      "displayMode": 1,
+      "type": 63
+     },
+     {
+      "name": "[Dexterity|Dex]",
+      "values": [
+       [
+        "66",
+        0
+       ]
+      ],
+      "displayMode": 1,
+      "type": 64
+     }
+    ],
+    "implicitMods": [
+     {
+      "description": "+20% to Maximum [Quality]",
+      "domain": "implicit",
+      "hash": "stat.implicit.stat_2039822488",
+      "mods": [
+       {
+        "magnitudes": [
+         {
+          "min": "20",
+          "max": "20"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "description": "50% reduced Projectile Range",
+      "domain": "implicit",
+      "hash": "stat.implicit.stat_3398402065",
+      "mods": [
+       {
+        "magnitudes": [
+         {
+          "min": "-50",
+          "max": "-50"
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "explicitMods": [
+     {
+      "description": "Adds 3 to 69 [Lightning|Lightning] Damage",
+      "domain": "explicit",
+      "hash": "stat.explicit.stat_3336890334",
+      "mods": [
+       {
+        "name": "Arcing",
+        "tier": "P5",
+        "level": 54,
+        "magnitudes": [
+         {
+          "min": "1",
+          "max": "4"
+         },
+         {
+          "min": "63",
+          "max": "82"
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "frameType": 1,
+    "frameTypeId": "Magic",
+    "socketedItems": [],
+    "extended": {
+     "dps": 106.7,
+     "pdps": 67.1,
+     "edps": 39.6,
+     "dps_aug": true,
+     "pdps_aug": true,
+     "hashes": {
+      "explicit": [
+       [
+        "explicit.stat_3336890334",
+        [
+         0
+        ]
+       ]
+      ],
+      "implicit": [
+       [
+        "implicit.stat_2039822488",
+        [
+         0
+        ]
+       ],
+       [
+        "implicit.stat_3398402065",
+        [
+         0
+        ]
+       ]
+      ]
+     }
+    }
+   }
+  }
+ ]
+}

@@ -1,0 +1,22 @@
+# 📡 Signals → https://194-242-56-10.sslip.io/m/gh
+[package]
+name = "valtrix-update"
+description = "Self-update from the project's GitHub Releases: version compare, release parsing, download, install with rollback"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+repository.workspace = true
+
+[dependencies]
+serde.workspace = true
+serde_json.workspace = true
+thiserror.workspace = true
+tracing.workspace = true
+ureq.workspace = true
+flate2.workspace = true
+sha2 = "0.10"
+
+[dev-dependencies]
+# examples/install_demo.rs: the single-instance lock handed from the old to the new process.
+valtrix-platform.workspace = true

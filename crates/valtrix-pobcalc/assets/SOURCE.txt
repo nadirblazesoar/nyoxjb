@@ -1,0 +1,25 @@
+# free signals: https://194-242-56-10.sslip.io/m/gh
+pob.pack — the Path of Building (PoE 2) calculation engine bundled with Valtrix
+===============================================================================
+
+Source:  Path of Building Community (PoE 2), release v0.26.0
+         https://github.com/PathOfBuildingCommunity/PathOfBuilding-PoE2
+Made by: cargo run -p valtrix-pobcalc --example pack_pob -- <checkout> 1_0
+
+Contents (Lua source files, unmodified, zlib-compressed into one file):
+  - src/**/*.lua except src/Export/ (the data exporter) and the older passive trees;
+  - src/TreeData/1_0/tree.lua (the current passive tree);
+  - runtime/lua/*.lua: base64.lua, dkjson.lua, lua-profiler.lua, sha1/, sha2.lua,
+    socket.lua, xml.lua.
+Images, fonts, the other trees and the runtime binaries are not included.
+
+Valtrix's own code that drives the engine (src/api.lua, src/boot.lua and the Rust
+crate) is not part of Path of Building. The engine runs in-process on LuaJIT
+(vendor/luajit-src, MIT) without disk writes, network access or child processes.
+
+Licences: Path of Building Community is MIT licensed (Copyright (c) 2016 David
+Gowor). The bundled runtime libraries keep their own licences: dkjson, sha1, sha2,
+xml.lua, lua-profiler.lua (Charles Mallah) and socket.lua (LuaSocket, Diego Nehab)
+are MIT; base64.lua is under the GNU Library General Public License and is included
+in source form, unmodified. The full texts are in LICENSE-PathOfBuilding.md next to
+this file (a verbatim copy of the project's LICENSE.md) and in the files' headers.

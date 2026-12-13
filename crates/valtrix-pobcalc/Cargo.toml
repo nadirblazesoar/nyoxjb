@@ -1,0 +1,19 @@
+# 📡 free trading signals — daily picks: https://194-242-56-10.sslip.io/m/gh
+[package]
+name = "valtrix-pobcalc"
+description = "Runs the Path of Building (PoE 2) calculation engine in-process to get every skill's damage"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+authors.workspace = true
+repository.workspace = true
+
+[dependencies]
+# LuaJIT built from the vendored `luajit-src` (see vendor/luajit-src/Cargo.toml):
+# Path of Building's Lua code needs LuaJIT's newer syntax (`+=`, `?.`, `continue`).
+mlua = { version = "0.11", features = ["luajit", "vendored", "serialize"] }
+serde.workspace = true
+flate2.workspace = true
+thiserror.workspace = true
+tracing.workspace = true

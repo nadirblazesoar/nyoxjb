@@ -1,0 +1,19 @@
+[package]
+name = "valtrix-clientlog"
+description = "Read-only access to PoE 2's text log (Client.txt): path detection, incremental tailing, line splitting"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+repository.workspace = true
+
+[dependencies]
+serde.workspace = true
+tracing.workspace = true
+
+[target.'cfg(windows)'.dependencies]
+windows = { version = "0.101", features = [
+    "Win32_Foundation",
+    "Win32_System_Registry",
+    "Win32_System_SystemInformation",
+] }

@@ -1,0 +1,8 @@
+# Rewards the game has that the RuneHelper list (rewards.tsv.gz, see tools/expedition_data.py) does not:
+# kind, quantities, then the names in the order of `GameLang` (en ru de fr es pt ko ja zh-Hant th).
+# Rune names are from our own game texts; a name that is not known stays empty.
+rune	1	Ancient Rune of Blades	Древняя руна клинков	Uralte Rune der Klingen		Runa antigua de cuchillas	Runa de Lâminas Antiga	칼날의 고대 룬	刃の古代ルーン	遠古刀刃符文	อักขระโบราณแห่งคมดาบ
+rune	1	Ancient Rune of Extraction	Древняя руна извлечения	Uralte Rune der Extraktion		Runa antigua de extracción	Runa da Extração Antiga	추출의 고대 룬	抽出の古代ルーン	遠古榨取符文	อักขระโบราณแห่งการสกัด
+rune	1	Ancient Rune of Mechanism	Древняя руна механизма	Uralte Rune der Mechanismen		Runa antigua de mecanismo	Runa do Mecanismo Antiga	기계 장치의 고대 룬	機構の古代ルーン	遠古機關符文	อักขระโบราณแห่งกลไก
+rune	1	Rune of Liberation	Руна освобождения	Rune der Befreiung	Rune de la Libération	Runa de liberación	Runa da Libertação	해방의 룬	解放のルーン	崇敬解放符文	อักขระแห่งการปลดแอก
+unique	1	Unique Sword									

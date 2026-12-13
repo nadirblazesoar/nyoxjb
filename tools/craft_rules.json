@@ -1,0 +1,207 @@
+{
+  "_comment": "Hand-written PoE2 1.0 crafting rules for the Valtrix Crafting tab. Each entry cites where the rule comes from (see target/research/crafting-data.md). Copied into crates/valtrix-craft/data/rules.json by tools/craft_data.py, which checks the references. 'verified': false marks values the research could not confirm on a primary source.",
+  "game_version": "1.0.0c",
+  "limits": {
+    "magic": [1, 1],
+    "rare": [3, 3],
+    "rare_jewel": [2, 2],
+    "source": [
+      "https://repoe-fork.github.io/poe2/base_items.json (Augmentation / Exalted Orb directions text: 'Magic items can have up to two random modifiers', 'up to six random modifiers')"
+    ],
+    "jewel_verified": false
+  },
+  "currencies": [
+    {
+      "id": "transmute", "name": "Orb of Transmutation", "kind": "transmute", "tier": "orb",
+      "effect": "Upgrades a Normal item to a Magic item with 1 modifier",
+      "source": ["https://repoe-fork.github.io/poe2/base_items.json"]
+    },
+    {
+      "id": "greater_transmute", "name": "Greater Orb of Transmutation", "kind": "transmute", "tier": "greater", "min_mod_level": 44,
+      "effect": "Upgrades a Normal item to a Magic item with 1 modifier of at least level 44",
+      "source": ["https://www.pathofexile.com/forum/view-thread/3932540 (0.5.0: 55 -> 44)"]
+    },
+    {
+      "id": "perfect_transmute", "name": "Perfect Orb of Transmutation", "kind": "transmute", "tier": "perfect", "min_mod_level": 70,
+      "effect": "Upgrades a Normal item to a Magic item with 1 modifier of at least level 70",
+      "source": ["https://poe2db.tw/us/Perfect_Orb_of_Transmutation"]
+    },
+    {
+      "id": "aug", "name": "Orb of Augmentation", "kind": "augment", "tier": "orb",
+      "effect": "Augments a Magic item with a new random modifier",
+      "source": ["https://repoe-fork.github.io/poe2/base_items.json"]
+    },
+    {
+      "id": "greater_aug", "name": "Greater Orb of Augmentation", "kind": "augment", "tier": "greater", "min_mod_level": 44,
+      "effect": "Augments a Magic item with a new random modifier of at least level 44",
+      "source": ["https://www.pathofexile.com/forum/view-thread/3932540 (0.5.0: 55 -> 44)"]
+    },
+    {
+      "id": "perfect_aug", "name": "Perfect Orb of Augmentation", "kind": "augment", "tier": "perfect", "min_mod_level": 70,
+      "effect": "Augments a Magic item with a new random modifier of at least level 70",
+      "source": ["https://poe2db.tw/us/Perfect_Orb_of_Transmutation (same floor as Transmutation)"]
+    },
+    {
+      "id": "regal", "name": "Regal Orb", "kind": "regal", "tier": "orb",
+      "effect": "Upgrades a Magic item to a Rare item, adding 1 modifier",
+      "source": ["https://repoe-fork.github.io/poe2/base_items.json"]
+    },
+    {
+      "id": "greater_regal", "name": "Greater Regal Orb", "kind": "regal", "tier": "greater", "min_mod_level": 35, "verified": false,
+      "effect": "Upgrades a Magic item to a Rare item, adding 1 modifier of at least level 35",
+      "source": ["https://rankedboost.com/path-of-exile-2/crafting/currency/"]
+    },
+    {
+      "id": "perfect_regal", "name": "Perfect Regal Orb", "kind": "regal", "tier": "perfect", "min_mod_level": 50, "verified": false,
+      "effect": "Upgrades a Magic item to a Rare item, adding 1 modifier of at least level 50",
+      "source": ["https://rankedboost.com/path-of-exile-2/crafting/currency/"]
+    },
+    {
+      "id": "exalt", "name": "Exalted Orb", "kind": "exalt", "tier": "orb",
+      "effect": "Augments a Rare item with a new random modifier",
+      "source": ["https://repoe-fork.github.io/poe2/base_items.json"]
+    },
+    {
+      "id": "greater_exalt", "name": "Greater Exalted Orb", "kind": "exalt", "tier": "greater", "min_mod_level": 35,
+      "effect": "Augments a Rare item with a new random modifier of at least level 35",
+      "source": ["https://poe2db.tw/us/Greater_Exalted_Orb"]
+    },
+    {
+      "id": "perfect_exalt", "name": "Perfect Exalted Orb", "kind": "exalt", "tier": "perfect", "min_mod_level": 50,
+      "effect": "Augments a Rare item with a new random modifier of at least level 50",
+      "source": ["https://rankedboost.com/path-of-exile-2/crafting/currency/"], "verified": false
+    },
+    {
+      "id": "chaos", "name": "Chaos Orb", "kind": "chaos", "tier": "orb",
+      "effect": "Removes a random modifier and augments a Rare item with a new random modifier",
+      "source": ["https://repoe-fork.github.io/poe2/base_items.json"]
+    },
+    {
+      "id": "greater_chaos", "name": "Greater Chaos Orb", "kind": "chaos", "tier": "greater", "min_mod_level": 35, "verified": false,
+      "effect": "Removes a random modifier and adds a new random modifier of at least level 35",
+      "source": ["https://rankedboost.com/path-of-exile-2/crafting/currency/"]
+    },
+    {
+      "id": "perfect_chaos", "name": "Perfect Chaos Orb", "kind": "chaos", "tier": "perfect", "min_mod_level": 50,
+      "effect": "Removes a random modifier and adds a new random modifier of at least level 50",
+      "source": ["https://poe2db.tw/us/Perfect_Chaos_Orb"]
+    },
+    {
+      "id": "alch", "name": "Orb of Alchemy", "kind": "alchemy", "tier": "orb",
+      "effect": "Upgrades a Normal or Magic item to a Rare item with 4 random modifiers; current modifiers are not retained",
+      "source": ["https://repoe-fork.github.io/poe2/base_items.json", "https://www.pathofexile.com/forum/view-thread/3862213 (0.3.1: works on Magic items)"]
+    },
+    {
+      "id": "annul", "name": "Orb of Annulment", "kind": "annul", "tier": "orb",
+      "effect": "Removes a random modifier from an item",
+      "source": ["https://repoe-fork.github.io/poe2/base_items.json", "https://repoe-fork.github.io/poe2/keywords.json (Fracture: cannot be removed or altered)"]
+    },
+    {
+      "id": "divine", "name": "Divine Orb", "kind": "divine", "tier": "orb",
+      "effect": "Randomises the numeric values of modifiers on an item",
+      "source": ["https://repoe-fork.github.io/poe2/base_items.json"]
+    },
+    {
+      "id": "fracturing", "name": "Fracturing Orb", "kind": "fracture", "tier": "orb", "min_fracturable": 4,
+      "effect": "Fractures a random modifier on a Rare item with at least 4 Fracturable modifiers, locking it in place. Desecrated modifiers cannot be fractured.",
+      "source": ["https://pathofexile2.com/community/post/683 (1.0.0: counts Fracturable modifiers)", "https://repoe-fork.github.io/poe2/base_items.json"]
+    },
+    {
+      "id": "vaal", "name": "Vaal Orb", "kind": "vaal", "tier": "orb",
+      "effect": "Modifies an item unpredictably and Corrupts it. Corrupted items cannot be modified again.",
+      "outcomes": ["no_change", "enchant", "socket", "reroll_affixes"],
+      "outcome_odds_known": false,
+      "source": ["https://repoe-fork.github.io/poe2/base_items.json", "https://maxroll.gg/poe2/resources/corruption-outcomes (third-party outcome list, no odds)"]
+    }
+  ],
+  "essences": {
+    "remove_then_add_types": ["Hysteria", "Delirium", "Horror", "Insanity", "Breach", "Abyss"],
+    "perfect_prefix": "Perfect ",
+    "display_mod_sides": { "EssenceDisplayDefences": "prefix", "EssenceDisplayAttributes": "suffix" },
+    "skip": ["Essence of the Abyss"],
+    "source": ["https://www.pathofexile.com/forum/view-thread/3826682 (0.3.0 essence rework)", "https://github.com/PathOfBuildingCommunity/PathOfBuilding-PoE2/blob/v0.26.0/src/Data/Essence.lua"]
+  },
+  "omens": [
+    {
+      "id": "sinistral_exaltation", "name": "Omen of Sinistral Exaltation", "for": ["exalt"], "effect": "add_prefix",
+      "text": "Your next Exalted Orb adds only prefix modifiers",
+      "source": ["https://repoe-fork.github.io/poe2/base_items.json"]
+    },
+    {
+      "id": "dextral_exaltation", "name": "Omen of Dextral Exaltation", "for": ["exalt"], "effect": "add_suffix",
+      "text": "Your next Exalted Orb adds only suffix modifiers",
+      "source": ["https://repoe-fork.github.io/poe2/base_items.json"]
+    },
+    {
+      "id": "greater_exaltation", "name": "Omen of Greater Exaltation", "for": ["exalt"], "effect": "add_two",
+      "text": "Your next Exalted Orb adds two modifiers",
+      "source": ["https://repoe-fork.github.io/poe2/base_items.json"]
+    },
+    {
+      "id": "whittling", "name": "Omen of Whittling", "for": ["chaos"], "effect": "remove_lowest",
+      "text": "Your next Chaos Orb removes the lowest level modifier",
+      "source": ["https://repoe-fork.github.io/poe2/base_items.json"]
+    },
+    {
+      "id": "sinistral_erasure", "name": "Omen of Sinistral Erasure", "for": ["chaos"], "effect": "remove_prefix",
+      "text": "Your next Chaos Orb removes only prefix modifiers",
+      "source": ["https://repoe-fork.github.io/poe2/base_items.json"]
+    },
+    {
+      "id": "dextral_erasure", "name": "Omen of Dextral Erasure", "for": ["chaos"], "effect": "remove_suffix",
+      "text": "Your next Chaos Orb removes only suffix modifiers",
+      "source": ["https://repoe-fork.github.io/poe2/base_items.json"]
+    },
+    {
+      "id": "sinistral_annulment", "name": "Omen of Sinistral Annulment", "for": ["annul"], "effect": "remove_prefix",
+      "text": "Your next Orb of Annulment removes only prefix modifiers",
+      "source": ["https://repoe-fork.github.io/poe2/base_items.json"]
+    },
+    {
+      "id": "dextral_annulment", "name": "Omen of Dextral Annulment", "for": ["annul"], "effect": "remove_suffix",
+      "text": "Your next Orb of Annulment removes only suffix modifiers",
+      "source": ["https://repoe-fork.github.io/poe2/base_items.json"]
+    },
+    {
+      "id": "greater_annulment", "name": "Omen of Greater Annulment", "for": ["annul"], "effect": "remove_two", "obtainable": false,
+      "text": "Your next Orb of Annulment removes two modifiers",
+      "source": ["https://repoe-fork.github.io/poe2/base_items.json", "https://www.pathofexile.com/forum/view-thread/3826682 (not obtainable since 0.3.0)"]
+    },
+    {
+      "id": "sinistral_crystallisation", "name": "Omen of Sinistral Crystallisation", "for": ["essence_swap"], "effect": "remove_prefix",
+      "text": "Your next Perfect or Corrupted Essence removes only prefix modifiers",
+      "source": ["https://repoe-fork.github.io/poe2/base_items.json"]
+    },
+    {
+      "id": "dextral_crystallisation", "name": "Omen of Dextral Crystallisation", "for": ["essence_swap"], "effect": "remove_suffix",
+      "text": "Your next Perfect or Corrupted Essence removes only suffix modifiers",
+      "source": ["https://repoe-fork.github.io/poe2/base_items.json"]
+    },
+    {
+      "id": "sinistral_alchemy", "name": "Omen of Sinistral Alchemy", "for": ["alchemy"], "effect": "max_prefixes", "obtainable": false,
+      "text": "Your next Orb of Alchemy results in the maximum number of prefix modifiers",
+      "source": ["https://repoe-fork.github.io/poe2/base_items.json", "https://www.pathofexile.com/forum/view-thread/3826682 (not obtainable since 0.3.0)"]
+    },
+    {
+      "id": "dextral_alchemy", "name": "Omen of Dextral Alchemy", "for": ["alchemy"], "effect": "max_suffixes", "obtainable": false,
+      "text": "Your next Orb of Alchemy results in the maximum number of suffix modifiers",
+      "source": ["https://repoe-fork.github.io/poe2/base_items.json", "https://www.pathofexile.com/forum/view-thread/3826682 (not obtainable since 0.3.0)"]
+    },
+    {
+      "id": "sinistral_coronation", "name": "Omen of Sinistral Coronation", "for": ["regal"], "effect": "add_prefix", "obtainable": false,
+      "text": "Your next Regal Orb adds only prefix modifiers",
+      "source": ["https://repoe-fork.github.io/poe2/base_items.json", "https://www.pathofexile.com/forum/view-thread/3826682 (not obtainable since 0.3.0)"]
+    },
+    {
+      "id": "dextral_coronation", "name": "Omen of Dextral Coronation", "for": ["regal"], "effect": "add_suffix", "obtainable": false,
+      "text": "Your next Regal Orb adds only suffix modifiers",
+      "source": ["https://repoe-fork.github.io/poe2/base_items.json", "https://www.pathofexile.com/forum/view-thread/3826682 (not obtainable since 0.3.0)"]
+    }
+  ],
+  "unknowns": [
+    "Real spawn weights: the client has only 0/1 eligibility; odds use equal weights per eligible modifier.",
+    "Whether the game first picks prefix or suffix, or draws from the merged pool (the simulator draws from the merged pool).",
+    "Vaal Orb outcome probabilities (simulated as equally likely).",
+    "How the minimum modifier level treats a family whose best eligible tier is below the floor (the simulator keeps that best tier)."
+  ]
+}

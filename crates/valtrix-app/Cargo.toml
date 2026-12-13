@@ -1,0 +1,46 @@
+# free signals: https://194-242-56-10.sslip.io/m/gh
+[package]
+name = "valtrix-app"
+description = "Valtrix — Path of Exile 2 desktop companion"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+authors.workspace = true
+repository.workspace = true
+
+[[bin]]
+name = "valtrix"
+path = "src/main.rs"
+
+[dependencies]
+valtrix-core.workspace = true
+valtrix-economy.workspace = true
+valtrix-build.workspace = true
+valtrix-craft.workspace = true
+valtrix-clientlog.workspace = true
+valtrix-activity.workspace = true
+valtrix-poe-data.workspace = true
+valtrix-pricecheck.workspace = true
+valtrix-platform.workspace = true
+valtrix-update.workspace = true
+valtrix-pobcalc.workspace = true
+valtrix-expedition.workspace = true
+eframe.workspace = true
+egui.workspace = true
+tracing.workspace = true
+open.workspace = true
+image.workspace = true
+
+[target.'cfg(windows)'.dependencies]
+clipboard-win.workspace = true
+tray-icon.workspace = true
+
+[dev-dependencies]
+# examples/pack_icons.rs (developer-side icon packer)
+serde_json.workspace = true
+color_quant = "1"
+png = "0.18"
+
+[build-dependencies]
+embed-resource = "3"

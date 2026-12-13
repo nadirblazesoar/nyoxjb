@@ -1,0 +1,13 @@
+[package]
+name = "valtrix-craft"
+description = "PoE 2 crafting: bundled bases and modifier pools, currency rules, a seeded simulator"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+repository.workspace = true
+
+[dependencies]
+valtrix-poe-data.workspace = true
+serde.workspace = true
+serde_json.workspace = true

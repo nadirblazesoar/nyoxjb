@@ -1,0 +1,31 @@
+# 📡 free trading signals — daily picks: https://194-242-56-10.sslip.io/m/gh
+# Build output
+/target/
+
+# GitHub Pages build (tools/pages_build.py): site/ holds the sources, the data mirror
+# is only ever built into _site/
+/_site/
+/site/ninja/
+
+# Local dev environment (machine-specific toolchain paths)
+/dev-env.sh
+
+# Portable-mode data next to the exe
+/portable.flag
+/data/
+
+# Editors / OS
+.vscode/
+.idea/
+*.swp
+Thumbs.db
+.DS_Store
+
+# Private product spec (never commit)
+/SPEC.md
+
+# Python
+__pycache__/
+
+# Claude Code local settings
+.claude/

@@ -1,0 +1,1828 @@
+# base type	item class (RePoE a017a63, tools/repoe_bases.py)
+Aberrant Sledge	Two Hand Maces
+Absent Amulet	Amulets
+Abyssal Cuirass	Body Armours
+Abyssal Flail	Flails
+Abyssal Signet	Rings
+Acrid Wand	Wands
+Adherent Bow	Bows
+Adherent Cuffs	Gloves
+Adherent Leggings	Boots
+Adherent's Raiment	Body Armours
+Adorned Coat	Body Armours
+Adorned Gloves	Gloves
+Adorned Wraps	Gloves
+Aegis Buckler	Bucklers
+Aegis Quarterstaff	Quarterstaves
+Aeonic Quarterstaff	Quarterstaves
+Aged Cuffs	Gloves
+Aged Tower Shield	Shields
+Akoyan Club	One Hand Maces
+Akoyan Spear	Spears
+Alloy Crossbow	Crossbows
+Alpha Talisman	Talismans
+Altar Robe	Body Armours
+Amber Amulet	Amulets
+Amethyst Charm	Charms
+Amethyst Ring	Rings
+Amphora Trap	Traps
+Ancestor Tower Shield	Shields
+Ancestral Mail	Body Armours
+Ancestral Sword	Two Hand Swords
+Ancestral Tiara	Helmets
+Anchorite Garb	Body Armours
+Ancient Buckler	Bucklers
+Ancient Cuffs	Gloves
+Ancient Gauntlets	Gloves
+Ancient Leggings	Boots
+Ancient Mail	Body Armours
+Ancient Mitts	Gloves
+Ancient Visor	Helmets
+Anemic Flask	Mana Flasks
+Anima Quarterstaff	Quarterstaves
+Antidote Charm	Charms
+Antler Focus	Foci
+Anvil Maul	Two Hand Maces
+Apostle Leggings	Boots
+Arcane Raiment	Body Armours
+Arced Blade	Two Hand Swords
+Arced Claw	Claws
+Arched Greataxe	Two Hand Axes
+Archon Crown	Helmets
+Arcing Quarterstaff	Quarterstaves
+Arming Longsword	Two Hand Swords
+Armoured Claw	Claws
+Aromatic Sceptre	Sceptres
+Array Buckler	Bucklers
+Arrayed Focus	Foci
+Arsonist's Trap	Traps
+Artillery Bow	Bows
+Ascetic Garb	Body Armours
+Ashbark Talisman	Talismans
+Ashen Staff	Staves
+Assassin Garb	Body Armours
+Attuned Focus	Foci
+Attuned Wand	Wands
+Aureate Targe	Shields
+Austere Garb	Body Armours
+Avian Mask	Helmets
+Avian Robe	Body Armours
+Avian Targe	Shields
+Avian Tiara	Helmets
+Azure Amulet	Amulets
+Balanced Longsword	Two Hand Swords
+Bandage Wraps	Gloves
+Bandit Hatchet	One Hand Axes
+Bandit Mace	One Hand Maces
+Bandit Mask	Helmets
+Bangled Sandals	Boots
+Barbarian Plate	Body Armours
+Barbarous Quarterstaff	Quarterstaves
+Barbed Bracers	Gloves
+Barbed Spear	Spears
+Baroque Gloves	Gloves
+Baroque Targe	Shields
+Barricade Tower Shield	Shields
+Barrier Quarterstaff	Quarterstaves
+Basket Trap	Traps
+Bastard Sword	Two Hand Swords
+Bastion Sabatons	Boots
+Battle Axe	One Hand Axes
+Battle Pick	One Hand Maces
+Beaded Circlet	Helmets
+Bearded Axe	One Hand Axes
+Bearskin Mantle	Body Armours
+Belted Coat	Body Armours
+Biostatic Ring	Rings
+Blackfire Crossbow	Crossbows
+Blacksmith Maul	Two Hand Maces
+Blacksteel Crest Shield	Shields
+Blacksteel Gauntlets	Gloves
+Blacksteel Sabatons	Boots
+Blacksteel Tower Shield	Shields
+Bladed Quarterstaff	Quarterstaves
+Bladed Shoes	Boots
+Bladed Spear	Spears
+Bladed Trap	Traps
+Bladeguard Buckler	Bucklers
+Blazon Crest Shield	Shields
+Bleak Crossbow	Crossbows
+Bloodletting Dagger	Daggers
+Bloodstone Amulet	Amulets
+Blunt Quiver	Quivers
+Boarding Hatchet	One Hand Axes
+Bold Sabatons	Boots
+Bolstered Mitts	Gloves
+Bolting Quarterstaff	Quarterstaves
+Bombard Crossbow	Crossbows
+Bone Raiment	Body Armours
+Bone Wand	Wands
+Bound Boots	Boots
+Bound Bracers	Gloves
+Bound Cuffs	Gloves
+Bound Leggings	Boots
+Bound Sandals	Boots
+Braced Sabatons	Boots
+Braced Tower Shield	Shields
+Braided Cuffs	Gloves
+Branched Spear	Spears
+Brazier Trap	Traps
+Breach Ring	Rings
+Brigand Mace	One Hand Maces
+Brigand Mask	Helmets
+Brimmed Helm	Helmets
+Broad Spear	Spears
+Broadhead Quiver	Quivers
+Broadsword	One Hand Swords
+Bronze Greaves	Boots
+Buckled Wraps	Gloves
+Bulwark Greaves	Boots
+Bulwark Tower Shield	Shields
+Burnished Gauntlets	Gloves
+Cabalist Helm	Helmets
+Calescent Hammer	One Hand Maces
+Cambric Wraps	Gloves
+Cannonade Crossbow	Crossbows
+Captain Gauntlets	Gloves
+Carved Greaves	Boots
+Carved Targe	Shields
+Carving Hatchet	One Hand Axes
+Cassis Helm	Helmets
+Cavalry Boots	Boots
+Cavalry Bow	Bows
+Ceremonial Halberd	Two Hand Axes
+Ceremonial Robe	Body Armours
+Chain Flail	Flails
+Chain Mail	Body Armours
+Chain Tiara	Helmets
+Chain Vestments	Body Armours
+Champion Cuirass	Body Armours
+Champion Helm	Helmets
+Changeling Talisman	Talismans
+Charged Dirk	Daggers
+Charmed Shoes	Boots
+Charred Shortsword	One Hand Swords
+Chieftain Bow	Bows
+Chieftain Cuirass	Body Armours
+Chieftain Sword	Two Hand Swords
+Chiming Staff	Staves
+Chiseled Targe	Shields
+Chronal Sceptre	Sceptres
+Cinched Boots	Boots
+Cinderbark Talisman	Talismans
+Cinquedea	Daggers
+Clamping Trap	Traps
+Clandestine Jacket	Body Armours
+Clasped Sceptre	Sceptres
+Clay Trap	Traps
+Claymore	Two Hand Swords
+Cleansing Charm	Charms
+Cleric Vestments	Body Armours
+Cloaked Mail	Body Armours
+Clockwork Trap	Traps
+Closed Helm	Helmets
+Coiled Buckler	Bucklers
+Colossal Life Flask	Life Flasks
+Colossal Mana Flask	Mana Flasks
+Colosseum Plate	Body Armours
+Commander Gauntlets	Gloves
+Commander Greathelm	Helmets
+Commander Sword	One Hand Swords
+Composite Bow	Bows
+Condemned Talisman	Talismans
+Conduit Trap	Traps
+Conjurer Mantle	Body Armours
+Conqueror Plate	Body Armours
+Conscripted Instrument	Crossbows
+Construct Crossbow	Crossbows
+Construct Hammer	One Hand Maces
+Corona Amulet	Amulets
+Corroded Greathelm	Helmets
+Corroded Longsword	Two Hand Swords
+Corsair Cap	Helmets
+Corsair Coat	Body Armours
+Corsair Vest	Body Armours
+Corvus Mantle	Body Armours
+Coursing Spear	Spears
+Covered Sabatons	Boots
+Covert Hood	Helmets
+Covetous Blade	Two Hand Swords
+Cowled Helm	Helmets
+Crackling Quarterstaff	Quarterstaves
+Crescent Axe	One Hand Axes
+Crescent Dagger	Daggers
+Crescent Quarterstaff	Quarterstaves
+Crescent Targe	Shields
+Crimson Amulet	Amulets
+Critical Wand	Wands
+Crone Knife	Daggers
+Crossblade Spear	Spears
+Crown Mace	One Hand Maces
+Crucible Tower Shield	Shields
+Crude Bow	Bows
+Crude Claw	Claws
+Cruel Talisman	Talismans
+Crumbling Maul	Two Hand Maces
+Cryptic Crown	Helmets
+Cryptic Helm	Helmets
+Cryptic Leggings	Boots
+Crystal Focus	Foci
+Cultist Bow	Bows
+Cultist Crown	Helmets
+Cultist Focus	Foci
+Cultist Gauntlets	Gloves
+Cultist Greathammer	Two Hand Maces
+Cultist Tower Shield	Shields
+Cumbrous Crossbow	Crossbows
+Cursed Blade	Two Hand Swords
+Cursespeaker's Robe	Body Armours
+Cutlass	One Hand Swords
+Daggerfoot Shoes	Boots
+Dark Blade	One Hand Swords
+Dark Staff	Staves
+Dastard Armour	Body Armours
+Death Mail	Body Armours
+Death Mantle	Body Armours
+Death Mask	Helmets
+Decorated Helm	Helmets
+Dedalian Crossbow	Crossbows
+Deerstalker Hood	Helmets
+Defiant Tower Shield	Shields
+Deified Crest Shield	Shields
+Dekharan Crest Shield	Shields
+Descry Crest Shield	Shields
+Desert Buckler	Bucklers
+Desert Cap	Helmets
+Desert Circlet	Helmets
+Desolate Crossbow	Crossbows
+Destroyer Mitts	Gloves
+Detailed Mitts	Gloves
+Devotional Sceptre	Sceptres
+Devouring Sceptre	Sceptres
+Diamond	Jewels
+Disintegrating Maul	Two Hand Maces
+Distorted Amulet	Amulets
+Divine Crown	Helmets
+Domed Helm	Helmets
+Double Belt	Belts
+Double Limb Bow	Bows
+Doubled Gauntlets	Gloves
+Dousing Charm	Charms
+Dragonscale Boots	Boots
+Drakeskin Boots	Boots
+Dread Hatchet	One Hand Axes
+Dread Longsword	Two Hand Swords
+Dreaming Quarterstaff	Quarterstaves
+Druidic Circlet	Helmets
+Druidic Crown	Helmets
+Druidic Focus	Foci
+Druidic Staff	Staves
+Dualstring Bow	Bows
+Dueling Wand	Wands
+Dull Hatchet	One Hand Axes
+Dunerunner Sandals	Boots
+Dusk Amulet	Amulets
+Dusk Ring	Rings
+Dyad Crossbow	Crossbows
+Edged Buckler	Bucklers
+Edged Claw	Claws
+Effigial Tower Shield	Shields
+Elaborate Sandals	Boots
+Elegant Crossbow	Crossbows
+Elegant Glaive	Two Hand Axes
+Elegant Greathelm	Helmets
+Elegant Greaves	Boots
+Elegant Mitts	Gloves
+Elegant Plate	Body Armours
+Elegant Slippers	Boots
+Elegant Wraps	Gloves
+Elementalist Robe	Body Armours
+Elite Greathelm	Helmets
+Embellished Gloves	Gloves
+Ember Greataxe	Two Hand Axes
+Emblem Crest Shield	Shields
+Embossed Boots	Boots
+Embroidered Boots	Boots
+Embroidered Gloves	Gloves
+Emerald	Jewels
+Emerald Ring	Rings
+Empyreal Crest Shield	Shields
+Energy Blade	One Hand Swords
+Engraved Bracers	Gloves
+Engraved Crest Shield	Shields
+Engraved Crossbow	Crossbows
+Engraved Focus	Foci
+Engraved Helm	Helmets
+Engraved Knife	Daggers
+Enlightened Robe	Body Armours
+Esoteric Crossbow	Crossbows
+Ethereal Blade	Daggers
+Evangelist Garb	Body Armours
+Execratus Hammer	One Hand Maces
+Executioner Greataxe	Two Hand Axes
+Explorer Armour	Body Armours
+Exquisite Vest	Body Armours
+Extended Cleaver	One Hand Axes
+Extravagant Crossbow	Crossbows
+Face Mask	Helmets
+Faithful Leggings	Boots
+Falchion	One Hand Swords
+Falconer's Jacket	Body Armours
+Familial Talisman	Talismans
+Fanatic Bow	Bows
+Fanatic Greathammer	Two Hand Maces
+Fang Talisman	Talismans
+Faridun Mask	Helmets
+Feathered Mitts	Gloves
+Feathered Raiment	Body Armours
+Feathered Robe	Body Armours
+Feathered Sandals	Boots
+Feathered Targe	Shields
+Feathered Tiara	Helmets
+Featherweight Boots	Boots
+Felled Greatclub	Two Hand Maces
+Felt Cap	Helmets
+Fierce Greathelm	Helmets
+Fine Belt	Belts
+Fine Bracers	Gloves
+Fire Quiver	Quivers
+Firm Bracers	Gloves
+Fishing Rod	Fishing Rods
+Fists of Stone	Gloves
+Flamberge	Two Hand Swords
+Flanged Mace	One Hand Maces
+Flared Boots	Boots
+Flared Mace	One Hand Maces
+Flax Sandals	Boots
+Flexed Crossbow	Crossbows
+Flexile Sabatons	Boots
+Flourished Longsword	Two Hand Swords
+Flowing Raiment	Body Armours
+Flying Spear	Spears
+Forest Crown	Helmets
+Forge Maul	Two Hand Maces
+Forked Claw	Claws
+Forked Spear	Spears
+Forking Belt	Belts
+Fortified Hammer	One Hand Maces
+Fortress Sabatons	Boots
+Fortress Tower Shield	Shields
+Frayed Shoes	Boots
+Freebooter Cap	Helmets
+Frenzied Talisman	Talismans
+Frigid Wand	Wands
+Full Plate	Body Armours
+Fungal Talisman	Talismans
+Fur Plate	Body Armours
+Fur-lined Targe	Shields
+Furtive Wraps	Gloves
+Fury Cleaver	One Hand Axes
+Fury Talisman	Talismans
+Gallant Helm	Helmets
+Galvanic Wand	Wands
+Gargantuan Life Flask	Life Flasks
+Gargantuan Mana Flask	Mana Flasks
+Garment	Body Armours
+Gauze Wraps	Gloves
+Gelid Staff	Staves
+Gemini Bow	Bows
+Gemini Crossbow	Crossbows
+Giant Life Flask	Life Flasks
+Giant Mana Flask	Mana Flasks
+Giant Maul	Two Hand Maces
+Gilded Vestments	Body Armours
+Gilt Leggings	Boots
+Glacial Fortress	Shields
+Gladiator Armour	Body Armours
+Gladiatorial Helm	Helmets
+Glass Shank	Daggers
+Gleaming Cuffs	Gloves
+Gloam Amulet	Amulets
+Gloam Ring	Rings
+Glorious Plate	Body Armours
+Glowering Crest Shield	Shields
+Gold Amulet	Amulets
+Gold Circlet	Helmets
+Gold Gloves	Gloves
+Gold Ring	Rings
+Goldcast Cuffs	Gloves
+Golden Blade	One Hand Swords
+Golden Bracers	Gloves
+Golden Caligae	Boots
+Golden Charm	Charms
+Golden Flame	Shields
+Golden Greaves	Boots
+Golden Hoop	Rings
+Golden Mail	Body Armours
+Golden Mantle	Body Armours
+Golden Obi	Belts
+Golden Plate	Body Armours
+Golden Shield	Shields
+Golden Targe	Shields
+Golden Visage	Helmets
+Golden Wreath	Helmets
+Goldwork Sabatons	Boots
+Goldworked Tower Shield	Shields
+Goliath Greathelm	Helmets
+Gothic Quarterstaff	Quarterstaves
+Gothic Sword	One Hand Swords
+Graceful Quarterstaff	Quarterstaves
+Grand Bracers	Gloves
+Grand Cuisses	Boots
+Grand Life Flask	Life Flasks
+Grand Mana Flask	Mana Flasks
+Grand Manchettes	Gloves
+Grand Regalia	Body Armours
+Grand Spear	Spears
+Grand Targe	Shields
+Grand Visage	Helmets
+Grasping Mail	Body Armours
+Grasping Ring	Rings
+Great Flail	Flails
+Greatbow	Bows
+Greater Life Flask	Life Flasks
+Greater Mana Flask	Mana Flasks
+Greatmace	Two Hand Maces
+Greatsword	Two Hand Swords
+Grim Gloves	Gloves
+Grinning Mask	Helmets
+Grounding Charm	Charms
+Guarded Flail	Flails
+Guarded Helm	Helmets
+Guardian Bow	Bows
+Guardian Greathelm	Helmets
+Guardian Quarterstaff	Quarterstaves
+Guardian Spear	Spears
+Gutspike Buckler	Bucklers
+Hallowed Crown	Helmets
+Hallowed Focus	Foci
+Hallowed Sceptre	Sceptres
+Hardened Bracers	Gloves
+Hardleather Coat	Body Armours
+Hardwood Spear	Spears
+Hardwood Targe	Shields
+Hatungo Garb	Body Armours
+Havoc Raiment	Body Armours
+Hawker's Jacket	Body Armours
+Heartcarver Mantle	Body Armours
+Heartwood Shortbow	Bows
+Heavy Belt	Belts
+Heavy Bow	Bows
+Heavy Crown	Helmets
+Heavy Greathammer	Two Hand Maces
+Heavy Plate	Body Armours
+Heavy Trap	Traps
+Hefty Quarterstaff	Quarterstaves
+Heirloom Cuffs	Gloves
+Helix Spear	Spears
+Heraldric Tower Shield	Shields
+Hermit Garb	Body Armours
+Heroic Armour	Body Armours
+Hewn Mask	Helmets
+Hexed Blade	Daggers
+Hexer's Robe	Body Armours
+Holy Flail	Flails
+Holy Longsword	Two Hand Swords
+Homeguard Greathelm	Helmets
+Honed Dagger	Daggers
+Hooded Mask	Helmets
+Hook Axe	One Hand Axes
+Hook Trap	Traps
+Hooked Claw	Claws
+Horned Crown	Helmets
+Howling Talisman	Talismans
+Hungering Longsword	Two Hand Swords
+Hunter Hood	Helmets
+Hunting Bracers	Gloves
+Hunting Coat	Body Armours
+Hunting Shoes	Boots
+Hunting Spear	Spears
+Icicle Flail	Flails
+Icicle Staff	Staves
+Imperial Greathelm	Helmets
+Imperial Robe	Body Armours
+Imperial Sword	One Hand Swords
+Infernal Crossbow	Crossbows
+Inquisitor Crown	Helmets
+Intricate Crest Shield	Shields
+Intricate Crossbow	Crossbows
+Intricate Gloves	Gloves
+Invoking Belt	Belts
+Iron Buckler	Bucklers
+Iron Crown	Helmets
+Iron Cuirass	Body Armours
+Iron Flail	Flails
+Iron Greaves	Boots
+Iron Ring	Rings
+Ironclad Vestments	Body Armours
+Ironhead Spear	Spears
+Ironmail Gauntlets	Gloves
+Ironwood Greathammer	Two Hand Maces
+Ironwood Shortbow	Bows
+Ironwood Targe	Shields
+Itinerant Jacket	Body Armours
+Jade Amulet	Amulets
+Jade Club	One Hand Maces
+Jade Talisman	Talismans
+Jade Tiara	Helmets
+Jagged Greataxe	Two Hand Axes
+Jagged Spear	Spears
+Jaw Trap	Traps
+Jewelled Gloves	Gloves
+Jingling Buckler	Bucklers
+Jingling Crest Shield	Shields
+Jingling Focus	Foci
+Juggernaut Plate	Body Armours
+Jungle Tiara	Helmets
+Kalguuran Cuffs	Gloves
+Kalguuran Forgehammer	One Hand Maces
+Kalguuran Shortsword	One Hand Swords
+Kamasan Tiara	Helmets
+Keth Raiment	Body Armours
+Khanda	Two Hand Swords
+Kinetic Ring	Rings
+Knight Armour	Body Armours
+Knightly Mitts	Gloves
+Kopis	One Hand Swords
+Lace Hood	Helmets
+Laced Boots	Boots
+Laced Sandals	Boots
+Lamellar Mail	Body Armours
+Lament Amulet	Amulets
+Laminate Buckler	Bucklers
+Lapis Amulet	Amulets
+Lattice Sandals	Boots
+Lavish Crown	Helmets
+Layered Gauntlets	Gloves
+Layered Vest	Body Armours
+Lazuli Ring	Rings
+Lead Trap	Traps
+Leaden Greathammer	Two Hand Maces
+Leather Buckler	Bucklers
+Leather Vest	Body Armours
+Leatherbound Hood	Helmets
+Leatherplate Boots	Boots
+Lesser Life Flask	Life Flasks
+Lesser Mana Flask	Mana Flasks
+Lethal Trap	Traps
+Leyline Focus	Foci
+Light Halberd	Two Hand Axes
+Linen Belt	Belts
+Linen Wraps	Gloves
+Lionheart Greaves	Boots
+Lithe Blade	Two Hand Swords
+Lizardscale Boots	Boots
+Lizardscale Coat	Body Armours
+Loaded Belt	Belts
+Long Belt	Belts
+Long Quarterstaff	Quarterstaves
+Lumbering Talisman	Talismans
+Lumen Mace	One Hand Maces
+Lunar Amulet	Amulets
+Lunar Quarterstaff	Quarterstaves
+Lupine Sceptre	Sceptres
+Luxurious Robe	Body Armours
+Luxurious Slippers	Boots
+Machete	One Hand Swords
+Magus Tiara	Helmets
+Mail Belt	Belts
+Mail Breaker	Daggers
+Mail Sabatons	Boots
+Mail Vestments	Body Armours
+Mailed Crown	Helmets
+Maji Platemail	Body Armours
+Maji Talisman	Talismans
+Makeshift Crossbow	Crossbows
+Mammoth Targe	Shields
+Mantled Mail	Body Armours
+Marabout Garb	Body Armours
+Maraketh Cuirass	Body Armours
+Marauding Mace	One Hand Maces
+Marching Mace	One Hand Maces
+Martyr Crown	Helmets
+Masked Greathelm	Helmets
+Massive Greathammer	Two Hand Maces
+Massive Mitts	Gloves
+Massive Spear	Spears
+Masterwork Trap	Traps
+Mechanised Trap	Traps
+Medallion Trap	Traps
+Medium Life Flask	Life Flasks
+Medium Mana Flask	Mana Flasks
+Mercenary Greathelm	Helmets
+Mercenary Targe	Shields
+Messer	One Hand Swords
+Metalworked Tower Shield	Shields
+Midnight Dirk	Daggers
+Militant Bow	Bows
+Mnemonic Ring	Rings
+Molten Hammer	One Hand Maces
+Molten Shortsword	One Hand Swords
+Monastic Garb	Body Armours
+Montante	Two Hand Swords
+Monument Greataxe	Two Hand Axes
+Monument Greaves	Boots
+Moon Dagger	Daggers
+Morning Star	One Hand Maces
+Mortuary Sword	One Hand Swords
+Mosaic Targe	Shields
+Moulded Mitts	Gloves
+Mystic Raiment	Body Armours
+Narrow Hood	Helmets
+Nettle Talisman	Talismans
+Noble Circlet	Helmets
+Noble Greathelm	Helmets
+Noble Sabatons	Boots
+Noble Tower Shield	Shields
+Oak Buckler	Bucklers
+Oak Greathammer	Two Hand Maces
+Oak Mask	Helmets
+Obliterator Bow	Bows
+Obsidian Dagger	Daggers
+Occultist Mantle	Body Armours
+Ochre Sceptre	Sceptres
+Offering Wand	Wands
+Oiled Jacket	Body Armours
+Omen Crest Shield	Shields
+Omen Sceptre	Sceptres
+Ominous Gloves	Gloves
+Oneiric Ring	Rings
+Opulent Gloves	Gloves
+Oracular Focus	Foci
+Orichalcum Spear	Spears
+Ornate Belt	Belts
+Ornate Buckler	Bucklers
+Ornate Cuffs	Gloves
+Ornate Gauntlets	Gloves
+Ornate Greaves	Boots
+Ornate Knife	Daggers
+Ornate Longsword	Two Hand Swords
+Ornate Mitts	Gloves
+Ornate Plate	Body Armours
+Ornate Ringmail	Body Armours
+Overclad Armour	Body Armours
+Padded Leggings	Boots
+Painted Buckler	Bucklers
+Painted Crest Shield	Shields
+Painted Crossbow	Crossbows
+Painted Tower Shield	Shields
+Paragon Greathelm	Helmets
+Paralysing Staff	Staves
+Pariah Mask	Helmets
+Parrying Dagger	Daggers
+Patchwork Vest	Body Armours
+Pathfinder Coat	Body Armours
+Pauascale Gloves	Gloves
+Pearl Buckler	Bucklers
+Pearl Ring	Rings
+Pearlescent Amulet	Amulets
+Pelage Targe	Shields
+Pelt Leggings	Boots
+Pelt Mantle	Body Armours
+Penetrating Quiver	Quivers
+Penumbra Amulet	Amulets
+Penumbra Ring	Rings
+Perching Staff	Staves
+Permafrost Staff	Staves
+Phalanx Tower Shield	Shields
+Phantom Kris	Daggers
+Pict Claw	Claws
+Piercing Claw	Claws
+Piercing Crossbow	Crossbows
+Pilgrim Vestments	Body Armours
+Pious Leggings	Boots
+Pious Quarterstaff	Quarterstaves
+Plate Belt	Belts
+Plate Gauntlets	Gloves
+Plate Piercer	Daggers
+Plated Buckler	Bucklers
+Plated Claw	Claws
+Plated Greaves	Boots
+Plated Mace	One Hand Maces
+Plated Mitts	Gloves
+Plated Vestments	Body Armours
+Plumed Cap	Helmets
+Plumed Focus	Foci
+Pointed Maul	Two Hand Maces
+Polished Bracers	Gloves
+Polished Targe	Shields
+Portent Amulet	Amulets
+Precise Greathammer	Two Hand Maces
+Primal Markings	Body Armours
+Primal Talisman	Talismans
+Primed Quiver	Quivers
+Primordial Blade	Two Hand Swords
+Primordial Wand	Wands
+Prismatic Ring	Rings
+Profane Cleaver	One Hand Axes
+Pronged Spear	Spears
+Protector Bow	Bows
+Pyrophyte Staff	Staves
+Quartered Crest Shield	Shields
+Quickslip Shoes	Boots
+Quilted Vest	Body Armours
+Rabid Talisman	Talismans
+Radiant Focus	Foci
+Raider Plate	Body Armours
+Rambler Jacket	Body Armours
+Rampart Tower Shield	Shields
+Rattling Sceptre	Sceptres
+Ravenous Staff	Staves
+Rawhide Belt	Belts
+Rawhide Boots	Boots
+Razor Quarterstaff	Quarterstaves
+Razorglass Claw	Claws
+Reaching Quarterstaff	Quarterstaves
+Reaping Staff	Staves
+Reaver Glaive	Two Hand Axes
+Reckoner Jacket	Body Armours
+Recurve Bow	Bows
+Reefsteel Greaves	Boots
+Refined Bracers	Gloves
+Refined Breach Ring	Rings
+Refined Trap	Traps
+Reflecting Staff	Staves
+Regalia Longsword	Two Hand Swords
+Rending Halberd	Two Hand Axes
+Rending Staff	Staves
+Revered Vestments	Body Armours
+Rhoahide Coat	Body Armours
+Rider Bow	Bows
+Ridged Buckler	Bucklers
+Riding Coat	Body Armours
+Righteous Cuffs	Gloves
+Ring	Rings
+Ring Flail	Flails
+Ring Mail	Body Armours
+Ringed Buckler	Bucklers
+Ringmail Gauntlets	Gloves
+Rippled Longsword	Two Hand Swords
+Ritual Dagger	Daggers
+Ritual Sword	Two Hand Swords
+River Raiment	Body Armours
+Riveted Mitts	Gloves
+Roaring Staff	Staves
+Roaring Talisman	Talismans
+Robust Crossbow	Crossbows
+Rogue Armour	Body Armours
+Rope Cuffs	Gloves
+Rotted Hood	Helmets
+Rotwood Oar	Staves
+Rough Greaves	Boots
+Royal Tower Shield	Shields
+Ruby	Jewels
+Ruby Charm	Charms
+Ruby Ring	Rings
+Rugged Cuirass	Body Armours
+Ruination Maul	Two Hand Maces
+Runed Focus	Foci
+Runefather's Grasping Mail	Body Armours
+Runeforged Abyssal Cuirass	Body Armours
+Runeforged Adherent Cuffs	Gloves
+Runeforged Adherent's Raiment	Body Armours
+Runeforged Adorned Coat	Body Armours
+Runeforged Adorned Gloves	Gloves
+Runeforged Adorned Wraps	Gloves
+Runeforged Aegis Buckler	Bucklers
+Runeforged Aged Cuffs	Gloves
+Runeforged Altar Robe	Body Armours
+Runeforged Ancestor Tower Shield	Shields
+Runeforged Ancestral Mail	Body Armours
+Runeforged Ancestral Tiara	Helmets
+Runeforged Anchorite Garb	Body Armours
+Runeforged Ancient Buckler	Bucklers
+Runeforged Ancient Cuffs	Gloves
+Runeforged Ancient Mitts	Gloves
+Runeforged Antler Focus	Foci
+Runeforged Apostle Leggings	Boots
+Runeforged Arcane Raiment	Body Armours
+Runeforged Arced Blade	Two Hand Swords
+Runeforged Archon Crown	Helmets
+Runeforged Array Buckler	Bucklers
+Runeforged Arrayed Focus	Foci
+Runeforged Ascetic Garb	Body Armours
+Runeforged Assassin Garb	Body Armours
+Runeforged Attuned Focus	Foci
+Runeforged Aureate Targe	Shields
+Runeforged Austere Garb	Body Armours
+Runeforged Avian Mask	Helmets
+Runeforged Avian Targe	Shields
+Runeforged Barbed Bracers	Gloves
+Runeforged Barbed Spear	Spears
+Runeforged Baroque Gloves	Gloves
+Runeforged Baroque Targe	Shields
+Runeforged Barricade Tower Shield	Shields
+Runeforged Bastard Sword	Two Hand Swords
+Runeforged Bastion Sabatons	Boots
+Runeforged Beaded Circlet	Helmets
+Runeforged Belted Coat	Body Armours
+Runeforged Blacksteel Crest Shield	Shields
+Runeforged Blacksteel Gauntlets	Gloves
+Runeforged Blacksteel Sabatons	Boots
+Runeforged Blacksteel Tower Shield	Shields
+Runeforged Bladed Shoes	Boots
+Runeforged Bladeguard Buckler	Bucklers
+Runeforged Blazon Crest Shield	Shields
+Runeforged Bold Sabatons	Boots
+Runeforged Bolstered Mitts	Gloves
+Runeforged Bombard Crossbow	Crossbows
+Runeforged Bone Raiment	Body Armours
+Runeforged Bound Bracers	Gloves
+Runeforged Bound Cuffs	Gloves
+Runeforged Bound Sandals	Boots
+Runeforged Braced Sabatons	Boots
+Runeforged Braced Tower Shield	Shields
+Runeforged Brigand Mask	Helmets
+Runeforged Brimmed Helm	Helmets
+Runeforged Bronze Greaves	Boots
+Runeforged Buckled Wraps	Gloves
+Runeforged Bulwark Greaves	Boots
+Runeforged Bulwark Tower Shield	Shields
+Runeforged Burnished Gauntlets	Gloves
+Runeforged Cabalist Helm	Helmets
+Runeforged Carved Greaves	Boots
+Runeforged Carved Targe	Shields
+Runeforged Cavalry Boots	Boots
+Runeforged Ceremonial Robe	Body Armours
+Runeforged Chain Mail	Body Armours
+Runeforged Chain Tiara	Helmets
+Runeforged Champion Cuirass	Body Armours
+Runeforged Champion Helm	Helmets
+Runeforged Changeling Talisman	Talismans
+Runeforged Charmed Shoes	Boots
+Runeforged Chieftain Cuirass	Body Armours
+Runeforged Chiseled Targe	Shields
+Runeforged Cinched Boots	Boots
+Runeforged Clandestine Jacket	Body Armours
+Runeforged Cleric Vestments	Body Armours
+Runeforged Cloaked Mail	Body Armours
+Runeforged Closed Helm	Helmets
+Runeforged Colosseum Plate	Body Armours
+Runeforged Commander Gauntlets	Gloves
+Runeforged Commander Greathelm	Helmets
+Runeforged Composite Bow	Bows
+Runeforged Conjurer Mantle	Body Armours
+Runeforged Conqueror Plate	Body Armours
+Runeforged Corsair Cap	Helmets
+Runeforged Corsair Coat	Body Armours
+Runeforged Corsair Vest	Body Armours
+Runeforged Corvus Mantle	Body Armours
+Runeforged Covered Sabatons	Boots
+Runeforged Covert Hood	Helmets
+Runeforged Cowled Helm	Helmets
+Runeforged Crescent Quarterstaff	Quarterstaves
+Runeforged Crescent Targe	Shields
+Runeforged Crucible Tower Shield	Shields
+Runeforged Crude Bow	Bows
+Runeforged Crumbling Maul	Two Hand Maces
+Runeforged Cryptic Crown	Helmets
+Runeforged Cryptic Helm	Helmets
+Runeforged Cryptic Leggings	Boots
+Runeforged Crystal Focus	Foci
+Runeforged Cultist Crown	Helmets
+Runeforged Cultist Focus	Foci
+Runeforged Cultist Gauntlets	Gloves
+Runeforged Cultist Greathammer	Two Hand Maces
+Runeforged Daggerfoot Shoes	Boots
+Runeforged Dastard Armour	Body Armours
+Runeforged Death Mail	Body Armours
+Runeforged Death Mantle	Body Armours
+Runeforged Death Mask	Helmets
+Runeforged Decorated Helm	Helmets
+Runeforged Deerstalker Hood	Helmets
+Runeforged Defiant Tower Shield	Shields
+Runeforged Deified Crest Shield	Shields
+Runeforged Dekharan Crest Shield	Shields
+Runeforged Desert Buckler	Bucklers
+Runeforged Desert Cap	Helmets
+Runeforged Destroyer Mitts	Gloves
+Runeforged Detailed Mitts	Gloves
+Runeforged Divine Crown	Helmets
+Runeforged Doubled Gauntlets	Gloves
+Runeforged Dragonscale Boots	Boots
+Runeforged Drakeskin Boots	Boots
+Runeforged Druidic Crown	Helmets
+Runeforged Druidic Focus	Foci
+Runeforged Dualstring Bow	Bows
+Runeforged Dunerunner Sandals	Boots
+Runeforged Dyad Crossbow	Crossbows
+Runeforged Edged Buckler	Bucklers
+Runeforged Effigial Tower Shield	Shields
+Runeforged Elaborate Sandals	Boots
+Runeforged Elegant Focus	Foci
+Runeforged Elegant Greathelm	Helmets
+Runeforged Elegant Greaves	Boots
+Runeforged Elegant Plate	Body Armours
+Runeforged Elegant Slippers	Boots
+Runeforged Elegant Wraps	Gloves
+Runeforged Elementalist Robe	Body Armours
+Runeforged Elite Greathelm	Helmets
+Runeforged Emblem Crest Shield	Shields
+Runeforged Embossed Boots	Boots
+Runeforged Embroidered Boots	Boots
+Runeforged Embroidered Gloves	Gloves
+Runeforged Empyreal Crest Shield	Shields
+Runeforged Engraved Bracers	Gloves
+Runeforged Engraved Focus	Foci
+Runeforged Enlightened Robe	Body Armours
+Runeforged Explorer Armour	Body Armours
+Runeforged Exquisite Vest	Body Armours
+Runeforged Face Mask	Helmets
+Runeforged Faithful Leggings	Boots
+Runeforged Falconer's Jacket	Body Armours
+Runeforged Familial Talisman	Talismans
+Runeforged Faridun Mask	Helmets
+Runeforged Feathered Mitts	Gloves
+Runeforged Feathered Raiment	Body Armours
+Runeforged Feathered Robe	Body Armours
+Runeforged Feathered Sandals	Boots
+Runeforged Feathered Targe	Shields
+Runeforged Feathered Tiara	Helmets
+Runeforged Felled Greatclub	Two Hand Maces
+Runeforged Felt Cap	Helmets
+Runeforged Fierce Greathelm	Helmets
+Runeforged Fine Bracers	Gloves
+Runeforged Firm Bracers	Gloves
+Runeforged Fists of Stone	Gloves
+Runeforged Flared Boots	Boots
+Runeforged Flax Sandals	Boots
+Runeforged Flexile Sabatons	Boots
+Runeforged Flowing Raiment	Body Armours
+Runeforged Forge Maul	Two Hand Maces
+Runeforged Forked Spear	Spears
+Runeforged Fortress Sabatons	Boots
+Runeforged Fortress Tower Shield	Shields
+Runeforged Frayed Shoes	Boots
+Runeforged Freebooter Cap	Helmets
+Runeforged Full Plate	Body Armours
+Runeforged Fur Plate	Body Armours
+Runeforged Furtive Wraps	Gloves
+Runeforged Gallant Helm	Helmets
+Runeforged Garment	Body Armours
+Runeforged Gauze Wraps	Gloves
+Runeforged Gilded Vestments	Body Armours
+Runeforged Gilt Leggings	Boots
+Runeforged Gladiator Armour	Body Armours
+Runeforged Gladiatorial Helm	Helmets
+Runeforged Gleaming Cuffs	Gloves
+Runeforged Glorious Plate	Body Armours
+Runeforged Glowering Crest Shield	Shields
+Runeforged Gold Circlet	Helmets
+Runeforged Gold Gloves	Gloves
+Runeforged Goldcast Cuffs	Gloves
+Runeforged Golden Mail	Body Armours
+Runeforged Golden Targe	Shields
+Runeforged Goldworked Tower Shield	Shields
+Runeforged Goliath Greathelm	Helmets
+Runeforged Gothic Quarterstaff	Quarterstaves
+Runeforged Grand Bracers	Gloves
+Runeforged Grand Cuisses	Boots
+Runeforged Grand Manchettes	Gloves
+Runeforged Grand Regalia	Body Armours
+Runeforged Grand Targe	Shields
+Runeforged Grand Visage	Helmets
+Runeforged Grasping Mail	Body Armours
+Runeforged Grim Gloves	Gloves
+Runeforged Grinning Mask	Helmets
+Runeforged Guarded Helm	Helmets
+Runeforged Guardian Greathelm	Helmets
+Runeforged Gutspike Buckler	Bucklers
+Runeforged Hallowed Crown	Helmets
+Runeforged Hallowed Focus	Foci
+Runeforged Hardened Bracers	Gloves
+Runeforged Hardleather Coat	Body Armours
+Runeforged Hardwood Spear	Spears
+Runeforged Hardwood Targe	Shields
+Runeforged Hatungo Garb	Body Armours
+Runeforged Havoc Raiment	Body Armours
+Runeforged Hawker's Jacket	Body Armours
+Runeforged Heartcarver Mantle	Body Armours
+Runeforged Heavy Crown	Helmets
+Runeforged Heavy Plate	Body Armours
+Runeforged Heraldric Tower Shield	Shields
+Runeforged Hermit Garb	Body Armours
+Runeforged Heroic Armour	Body Armours
+Runeforged Hewn Mask	Helmets
+Runeforged Hexer's Robe	Body Armours
+Runeforged Hooded Mask	Helmets
+Runeforged Horned Crown	Helmets
+Runeforged Hunter Hood	Helmets
+Runeforged Hunting Shoes	Boots
+Runeforged Hunting Spear	Spears
+Runeforged Imperial Greathelm	Helmets
+Runeforged Imperial Robe	Body Armours
+Runeforged Inquisitor Crown	Helmets
+Runeforged Intricate Crest Shield	Shields
+Runeforged Intricate Gloves	Gloves
+Runeforged Iron Buckler	Bucklers
+Runeforged Iron Crown	Helmets
+Runeforged Iron Cuirass	Body Armours
+Runeforged Iron Greaves	Boots
+Runeforged Ironclad Vestments	Body Armours
+Runeforged Ironhead Spear	Spears
+Runeforged Itinerant Jacket	Body Armours
+Runeforged Jade Tiara	Helmets
+Runeforged Jewelled Gloves	Gloves
+Runeforged Jingling Buckler	Bucklers
+Runeforged Jingling Crest Shield	Shields
+Runeforged Juggernaut Plate	Body Armours
+Runeforged Jungle Tiara	Helmets
+Runeforged Kalguuran Cuffs	Gloves
+Runeforged Kalguuran Forgehammer	One Hand Maces
+Runeforged Kamasan Tiara	Helmets
+Runeforged Keth Raiment	Body Armours
+Runeforged Knight Armour	Body Armours
+Runeforged Knightly Mitts	Gloves
+Runeforged Lace Hood	Helmets
+Runeforged Laced Boots	Boots
+Runeforged Lamellar Mail	Body Armours
+Runeforged Laminate Buckler	Bucklers
+Runeforged Lattice Sandals	Boots
+Runeforged Lavish Crown	Helmets
+Runeforged Layered Gauntlets	Gloves
+Runeforged Layered Vest	Body Armours
+Runeforged Leaden Greathammer	Two Hand Maces
+Runeforged Leather Buckler	Bucklers
+Runeforged Leather Vest	Body Armours
+Runeforged Leatherbound Hood	Helmets
+Runeforged Leatherplate Boots	Boots
+Runeforged Leyline Focus	Foci
+Runeforged Linen Wraps	Gloves
+Runeforged Lizardscale Boots	Boots
+Runeforged Lizardscale Coat	Body Armours
+Runeforged Long Quarterstaff	Quarterstaves
+Runeforged Luxurious Slippers	Boots
+Runeforged Magus Focus	Foci
+Runeforged Magus Tiara	Helmets
+Runeforged Mail Sabatons	Boots
+Runeforged Mail Vestments	Body Armours
+Runeforged Makeshift Crossbow	Crossbows
+Runeforged Mammoth Targe	Shields
+Runeforged Mantled Mail	Body Armours
+Runeforged Marabout Garb	Body Armours
+Runeforged Maraketh Cuirass	Body Armours
+Runeforged Marching Mace	One Hand Maces
+Runeforged Martyr Crown	Helmets
+Runeforged Masked Greathelm	Helmets
+Runeforged Massive Mitts	Gloves
+Runeforged Monastic Garb	Body Armours
+Runeforged Monument Greaves	Boots
+Runeforged Morning Star	One Hand Maces
+Runeforged Mosaic Targe	Shields
+Runeforged Moulded Mitts	Gloves
+Runeforged Mystic Raiment	Body Armours
+Runeforged Nettle Talisman	Talismans
+Runeforged Noble Circlet	Helmets
+Runeforged Noble Greathelm	Helmets
+Runeforged Noble Sabatons	Boots
+Runeforged Noble Tower Shield	Shields
+Runeforged Oak Greathammer	Two Hand Maces
+Runeforged Occultist Mantle	Body Armours
+Runeforged Omen Crest Shield	Shields
+Runeforged Opulent Gloves	Gloves
+Runeforged Ornate Buckler	Bucklers
+Runeforged Ornate Cuffs	Gloves
+Runeforged Ornate Gauntlets	Gloves
+Runeforged Ornate Greaves	Boots
+Runeforged Ornate Mitts	Gloves
+Runeforged Ornate Plate	Body Armours
+Runeforged Overclad Armour	Body Armours
+Runeforged Padded Leggings	Boots
+Runeforged Painted Tower Shield	Shields
+Runeforged Paragon Greathelm	Helmets
+Runeforged Pariah Mask	Helmets
+Runeforged Pathfinder Coat	Body Armours
+Runeforged Pauascale Gloves	Gloves
+Runeforged Pearl Buckler	Bucklers
+Runeforged Pelage Targe	Shields
+Runeforged Pelt Leggings	Boots
+Runeforged Pelt Mantle	Body Armours
+Runeforged Phalanx Tower Shield	Shields
+Runeforged Pilgrim Vestments	Body Armours
+Runeforged Pious Leggings	Boots
+Runeforged Plate Gauntlets	Gloves
+Runeforged Plated Buckler	Bucklers
+Runeforged Plated Vestments	Body Armours
+Runeforged Plumed Cap	Helmets
+Runeforged Plumed Focus	Foci
+Runeforged Pointed Maul	Two Hand Maces
+Runeforged Polished Bracers	Gloves
+Runeforged Polished Targe	Shields
+Runeforged Primal Markings	Body Armours
+Runeforged Quartered Crest Shield	Shields
+Runeforged Quickslip Shoes	Boots
+Runeforged Quilted Vest	Body Armours
+Runeforged Raider Plate	Body Armours
+Runeforged Rambler Jacket	Body Armours
+Runeforged Rampart Tower Shield	Shields
+Runeforged Rawhide Boots	Boots
+Runeforged Reckoner Jacket	Body Armours
+Runeforged Recurve Bow	Bows
+Runeforged Reefsteel Greaves	Boots
+Runeforged Refined Bracers	Gloves
+Runeforged Revered Vestments	Body Armours
+Runeforged Rhoahide Coat	Body Armours
+Runeforged Ridged Buckler	Bucklers
+Runeforged Righteous Cuffs	Gloves
+Runeforged Ringed Buckler	Bucklers
+Runeforged Ringmail Gauntlets	Gloves
+Runeforged River Raiment	Body Armours
+Runeforged Riveted Mitts	Gloves
+Runeforged Rogue Armour	Body Armours
+Runeforged Rope Cuffs	Gloves
+Runeforged Rough Greaves	Boots
+Runeforged Royal Tower Shield	Shields
+Runeforged Runed Focus	Foci
+Runeforged Runner Vest	Body Armours
+Runeforged Rusted Cuirass	Body Armours
+Runeforged Rusted Greathelm	Helmets
+Runeforged Sacramental Robe	Body Armours
+Runeforged Sacred Focus	Foci
+Runeforged Sacrificial Mantle	Body Armours
+Runeforged Sacrificial Regalia	Body Armours
+Runeforged Saintly Crown	Helmets
+Runeforged Sandsworn Sandals	Boots
+Runeforged Sandsworn Tiara	Helmets
+Runeforged Scale Mail	Body Armours
+Runeforged Scalper's Jacket	Body Armours
+Runeforged Scholar's Raiment	Body Armours
+Runeforged Scoundrel Jacket	Body Armours
+Runeforged Scout's Vest	Body Armours
+Runeforged Seastorm Mantle	Body Armours
+Runeforged Sectarian Crest Shield	Shields
+Runeforged Sectioned Bracers	Gloves
+Runeforged Secured Leggings	Boots
+Runeforged Secured Wraps	Gloves
+Runeforged Seer Crest Shield	Shields
+Runeforged Sekhema Sandals	Boots
+Runeforged Sekheman Crest Shield	Shields
+Runeforged Sentinel Greathelm	Helmets
+Runeforged Serpentscale Boots	Boots
+Runeforged Serpentscale Coat	Body Armours
+Runeforged Shabby Hood	Helmets
+Runeforged Shaded Mask	Helmets
+Runeforged Shaman Mantle	Body Armours
+Runeforged Shamanistic Leggings	Boots
+Runeforged Shielded Helm	Helmets
+Runeforged Shortbow	Bows
+Runeforged Shrouded Mail	Body Armours
+Runeforged Shrouded Vest	Body Armours
+Runeforged Sigil Crest Shield	Shields
+Runeforged Signet Cuffs	Gloves
+Runeforged Silk Robe	Body Armours
+Runeforged Silk Slippers	Boots
+Runeforged Sirenscale Gloves	Gloves
+Runeforged Skycrown Tiara	Helmets
+Runeforged Sleek Jacket	Body Armours
+Runeforged Slim Mace	One Hand Maces
+Runeforged Slipstrike Vest	Body Armours
+Runeforged Smuggler Coat	Body Armours
+Runeforged Soaring Mask	Helmets
+Runeforged Soaring Targe	Shields
+Runeforged Soldier Cuirass	Body Armours
+Runeforged Soldier Greathelm	Helmets
+Runeforged Solid Mask	Helmets
+Runeforged Sombre Gloves	Gloves
+Runeforged Sorcerous Tiara	Helmets
+Runeforged Spiked Bracers	Gloves
+Runeforged Spiked Buckler	Bucklers
+Runeforged Spiked Club	One Hand Maces
+Runeforged Spikeward Buckler	Bucklers
+Runeforged Spined Bracers	Gloves
+Runeforged Spiral Wraps	Gloves
+Runeforged Spired Greathelm	Helmets
+Runeforged Spiritbone Crown	Helmets
+Runeforged Splintered Tower Shield	Shields
+Runeforged Stacked Sabatons	Boots
+Runeforged Stalking Bracers	Gloves
+Runeforged Steel Plate	Body Armours
+Runeforged Steelmail Gauntlets	Gloves
+Runeforged Steelpoint Quarterstaff	Quarterstaves
+Runeforged Steelpoint Shoes	Boots
+Runeforged Stitched Gloves	Gloves
+Runeforged Stocky Mitts	Gloves
+Runeforged Stoic Crest Shield	Shields
+Runeforged Stone Cuirass	Body Armours
+Runeforged Stone Greaves	Boots
+Runeforged Stone Targe	Shields
+Runeforged Stone Tower Shield	Shields
+Runeforged Stratified Targe	Shields
+Runeforged Straw Sandals	Boots
+Runeforged Strider Vest	Body Armours
+Runeforged Studded Boots	Boots
+Runeforged Studded Greatclub	Two Hand Maces
+Runeforged Studded Sandals	Boots
+Runeforged Studded Targe	Shields
+Runeforged Studded Vest	Body Armours
+Runeforged Sturdy Crossbow	Crossbows
+Runeforged Suede Bracers	Gloves
+Runeforged Swathed Cap	Helmets
+Runeforged Swiftstalker Coat	Body Armours
+Runeforged Tasalian Focus	Foci
+Runeforged Tasalian Greaves	Boots
+Runeforged Tattered Robe	Body Armours
+Runeforged Tawhoan Tower Shield	Shields
+Runeforged Tempered Mitts	Gloves
+Runeforged Temple Maul	Two Hand Maces
+Runeforged Tense Crossbow	Crossbows
+Runeforged Thane Mail	Body Armours
+Runeforged Threaded Shoes	Boots
+Runeforged Tideseer Mantle	Body Armours
+Runeforged Titan Mitts	Gloves
+Runeforged Tonal Focus	Foci
+Runeforged Torn Gloves	Gloves
+Runeforged Totemic Greaves	Boots
+Runeforged Tournament Mail	Body Armours
+Runeforged Trailblazer Armour	Body Armours
+Runeforged Trapper Hood	Helmets
+Runeforged Treerunner Shoes	Boots
+Runeforged Tribal Mask	Helmets
+Runeforged Trimmed Greaves	Boots
+Runeforged Twig Circlet	Helmets
+Runeforged Twig Focus	Foci
+Runeforged Twilight Tiara	Helmets
+Runeforged Umbral Garb	Body Armours
+Runeforged Utility Wraps	Gloves
+Runeforged Utzaal Cuirass	Body Armours
+Runeforged Vaal Crest Shield	Shields
+Runeforged Vaal Cuirass	Body Armours
+Runeforged Vaal Gloves	Gloves
+Runeforged Vaal Greaves	Boots
+Runeforged Vaal Mitts	Gloves
+Runeforged Vaal Tower Shield	Shields
+Runeforged Vaal Wraps	Gloves
+Runeforged Vagabond Armour	Body Armours
+Runeforged Veiled Mask	Helmets
+Runeforged Velour Shoes	Boots
+Runeforged Velvet Cap	Helmets
+Runeforged Venerated Mantle	Body Armours
+Runeforged Vermeil Circlet	Helmets
+Runeforged Veteran Sabatons	Boots
+Runeforged Vicious Talisman	Talismans
+Runeforged Vile Robe	Body Armours
+Runeforged Viper Cap	Helmets
+Runeforged Visored Helm	Helmets
+Runeforged Voodoo Focus	Foci
+Runeforged Votive Raiment	Body Armours
+Runeforged Wanderer Shoes	Boots
+Runeforged War Spear	Spears
+Runeforged War Wraps	Gloves
+Runeforged Warded Helm	Helmets
+Runeforged Warden Bow	Bows
+Runeforged Warlock Leggings	Boots
+Runeforged Warlord Cuirass	Body Armours
+Runeforged Warmonger Greathelm	Helmets
+Runeforged Warpick	One Hand Maces
+Runeforged Warrior Greathelm	Helmets
+Runeforged Waxed Jacket	Body Armours
+Runeforged Wayfarer Jacket	Body Armours
+Runeforged Wayward Crest Shield	Shields
+Runeforged Weaver Leggings	Boots
+Runeforged Whorl Focus	Foci
+Runeforged Wicker Tiara	Helmets
+Runeforged Winged Spear	Spears
+Runeforged Wolfskin Mantle	Body Armours
+Runeforged Wooden Buckler	Bucklers
+Runeforged Wooden Club	One Hand Maces
+Runeforged Woven Cap	Helmets
+Runeforged Woven Focus	Foci
+Runeforged Wrapped Cap	Helmets
+Runeforged Wrapped Greathelm	Helmets
+Runeforged Wrapped Quarterstaff	Quarterstaves
+Runeforged Wrapped Sandals	Boots
+Runeforged Wyrmscale Coat	Body Armours
+Runeforged Zealot Bow	Bows
+Runeforged Zealot Gauntlets	Gloves
+Runeforged Zenith Vestments	Body Armours
+Runemastered Aberrant Sledge	Two Hand Maces
+Runemastered Adorned Coat	Body Armours
+Runemastered Aged Cuffs	Gloves
+Runemastered Altar Robe	Body Armours
+Runemastered Ancestral Mail	Body Armours
+Runemastered Anchorite Garb	Body Armours
+Runemastered Ancient Leggings	Boots
+Runemastered Ancient Mail	Body Armours
+Runemastered Ancient Visor	Helmets
+Runemastered Antler Focus	Foci
+Runemastered Arcane Raiment	Body Armours
+Runemastered Array Buckler	Bucklers
+Runemastered Assassin Garb	Body Armours
+Runemastered Barricade Tower Shield	Shields
+Runemastered Beaded Circlet	Helmets
+Runemastered Blacksteel Tower Shield	Shields
+Runemastered Blazon Crest Shield	Shields
+Runemastered Bolstered Mitts	Gloves
+Runemastered Bone Raiment	Body Armours
+Runemastered Braced Sabatons	Boots
+Runemastered Braced Tower Shield	Shields
+Runemastered Brimmed Helm	Helmets
+Runemastered Bronze Greaves	Boots
+Runemastered Buckled Wraps	Gloves
+Runemastered Burnished Gauntlets	Gloves
+Runemastered Chain Mail	Body Armours
+Runemastered Chain Tiara	Helmets
+Runemastered Cinched Boots	Boots
+Runemastered Cleric Vestments	Body Armours
+Runemastered Cloaked Mail	Body Armours
+Runemastered Corsair Cap	Helmets
+Runemastered Corvus Mantle	Body Armours
+Runemastered Covered Sabatons	Boots
+Runemastered Covert Hood	Helmets
+Runemastered Cowled Helm	Helmets
+Runemastered Crescent Targe	Shields
+Runemastered Crucible Tower Shield	Shields
+Runemastered Crystal Focus	Foci
+Runemastered Cultist Crown	Helmets
+Runemastered Death Mask	Helmets
+Runemastered Decorated Helm	Helmets
+Runemastered Doubled Gauntlets	Gloves
+Runemastered Dyad Crossbow	Crossbows
+Runemastered Effigial Tower Shield	Shields
+Runemastered Elementalist Robe	Body Armours
+Runemastered Elite Greathelm	Helmets
+Runemastered Emblem Crest Shield	Shields
+Runemastered Embossed Boots	Boots
+Runemastered Embroidered Gloves	Gloves
+Runemastered Engraved Focus	Foci
+Runemastered Explorer Armour	Body Armours
+Runemastered Exquisite Vest	Body Armours
+Runemastered Face Mask	Helmets
+Runemastered Familial Talisman	Talismans
+Runemastered Feathered Robe	Body Armours
+Runemastered Feathered Sandals	Boots
+Runemastered Feathered Tiara	Helmets
+Runemastered Felled Greatclub	Two Hand Maces
+Runemastered Felt Cap	Helmets
+Runemastered Fierce Greathelm	Helmets
+Runemastered Fine Bracers	Gloves
+Runemastered Firm Bracers	Gloves
+Runemastered Full Plate	Body Armours
+Runemastered Furtive Wraps	Gloves
+Runemastered Garment	Body Armours
+Runemastered Gauze Wraps	Gloves
+Runemastered Gilded Vestments	Body Armours
+Runemastered Glacial Fortress	Shields
+Runemastered Gold Circlet	Helmets
+Runemastered Goldcast Cuffs	Gloves
+Runemastered Gothic Quarterstaff	Quarterstaves
+Runemastered Grand Cuisses	Boots
+Runemastered Grand Manchettes	Gloves
+Runemastered Grand Regalia	Body Armours
+Runemastered Grand Visage	Helmets
+Runemastered Grasping Mail	Body Armours
+Runemastered Guarded Helm	Helmets
+Runemastered Hardwood Targe	Shields
+Runemastered Havoc Raiment	Body Armours
+Runemastered Heavy Belt	Belts
+Runemastered Heavy Crown	Helmets
+Runemastered Heraldric Tower Shield	Shields
+Runemastered Hermit Garb	Body Armours
+Runemastered Heroic Armour	Body Armours
+Runemastered Hewn Mask	Helmets
+Runemastered Hexer's Robe	Body Armours
+Runemastered Hooded Mask	Helmets
+Runemastered Horned Crown	Helmets
+Runemastered Hunter Hood	Helmets
+Runemastered Hunting Shoes	Boots
+Runemastered Intricate Crest Shield	Shields
+Runemastered Intricate Gloves	Gloves
+Runemastered Iron Buckler	Bucklers
+Runemastered Iron Crown	Helmets
+Runemastered Iron Cuirass	Body Armours
+Runemastered Iron Greaves	Boots
+Runemastered Ironclad Vestments	Body Armours
+Runemastered Ironhead Spear	Spears
+Runemastered Jade Tiara	Helmets
+Runemastered Jewelled Gloves	Gloves
+Runemastered Jingling Crest Shield	Shields
+Runemastered Keth Raiment	Body Armours
+Runemastered Knight Armour	Body Armours
+Runemastered Lace Hood	Helmets
+Runemastered Laced Boots	Boots
+Runemastered Lattice Sandals	Boots
+Runemastered Layered Gauntlets	Gloves
+Runemastered Leather Buckler	Bucklers
+Runemastered Leather Vest	Body Armours
+Runemastered Leatherbound Hood	Helmets
+Runemastered Linen Wraps	Gloves
+Runemastered Lizardscale Boots	Boots
+Runemastered Long Quarterstaff	Quarterstaves
+Runemastered Magus Tiara	Helmets
+Runemastered Mail Sabatons	Boots
+Runemastered Mail Vestments	Body Armours
+Runemastered Marabout Garb	Body Armours
+Runemastered Maraketh Cuirass	Body Armours
+Runemastered Martyr Crown	Helmets
+Runemastered Moulded Mitts	Gloves
+Runemastered Nettle Talisman	Talismans
+Runemastered Oak Greathammer	Two Hand Maces
+Runemastered Omen Crest Shield	Shields
+Runemastered Ornate Buckler	Bucklers
+Runemastered Ornate Ringmail	Body Armours
+Runemastered Painted Tower Shield	Shields
+Runemastered Pathfinder Coat	Body Armours
+Runemastered Pauascale Gloves	Gloves
+Runemastered Pilgrim Vestments	Body Armours
+Runemastered Plate Gauntlets	Gloves
+Runemastered Plated Buckler	Bucklers
+Runemastered Plumed Cap	Helmets
+Runemastered Plumed Focus	Foci
+Runemastered Primal Markings	Body Armours
+Runemastered Quilted Vest	Body Armours
+Runemastered Raider Plate	Body Armours
+Runemastered Rampart Tower Shield	Shields
+Runemastered Revered Vestments	Body Armours
+Runemastered Rhoahide Coat	Body Armours
+Runemastered Ridged Buckler	Bucklers
+Runemastered Ringmail Gauntlets	Gloves
+Runemastered Riveted Mitts	Gloves
+Runemastered Rogue Armour	Body Armours
+Runemastered Rope Cuffs	Gloves
+Runemastered Rough Greaves	Boots
+Runemastered Runic Fork	Wands
+Runemastered Rusted Cuirass	Body Armours
+Runemastered Rusted Greathelm	Helmets
+Runemastered Sacrificial Mantle	Body Armours
+Runemastered Sacrificial Regalia	Body Armours
+Runemastered Scale Mail	Body Armours
+Runemastered Scalper's Jacket	Body Armours
+Runemastered Scholar's Raiment	Body Armours
+Runemastered Scout's Vest	Body Armours
+Runemastered Sectioned Bracers	Gloves
+Runemastered Secured Leggings	Boots
+Runemastered Serpentscale Coat	Body Armours
+Runemastered Shabby Hood	Helmets
+Runemastered Shaman Mantle	Body Armours
+Runemastered Shielded Helm	Helmets
+Runemastered Shrouded Vest	Body Armours
+Runemastered Sigil Crest Shield	Shields
+Runemastered Silk Robe	Body Armours
+Runemastered Silk Slippers	Boots
+Runemastered Smuggler Coat	Body Armours
+Runemastered Soldier Greathelm	Helmets
+Runemastered Solid Mask	Helmets
+Runemastered Sombre Gloves	Gloves
+Runemastered Spiked Buckler	Bucklers
+Runemastered Spined Bracers	Gloves
+Runemastered Spiral Wraps	Gloves
+Runemastered Spired Greathelm	Helmets
+Runemastered Spiritbone Crown	Helmets
+Runemastered Splintered Tower Shield	Shields
+Runemastered Stacked Sabatons	Boots
+Runemastered Steel Plate	Body Armours
+Runemastered Stitched Gloves	Gloves
+Runemastered Stocky Mitts	Gloves
+Runemastered Stone Greaves	Boots
+Runemastered Straw Sandals	Boots
+Runemastered Strider Vest	Body Armours
+Runemastered Studded Boots	Boots
+Runemastered Studded Greatclub	Two Hand Maces
+Runemastered Studded Vest	Body Armours
+Runemastered Suede Bracers	Gloves
+Runemastered Tattered Robe	Body Armours
+Runemastered Tempered Mitts	Gloves
+Runemastered Tenebrous Crown	Helmets
+Runemastered Tense Crossbow	Crossbows
+Runemastered Threaded Shoes	Boots
+Runemastered Tideseer Mantle	Body Armours
+Runemastered Titan Mitts	Gloves
+Runemastered Tonal Focus	Foci
+Runemastered Torment Club	One Hand Maces
+Runemastered Torment Jacket	Body Armours
+Runemastered Torn Gloves	Gloves
+Runemastered Tribal Mask	Helmets
+Runemastered Trimmed Greaves	Boots
+Runemastered Twig Circlet	Helmets
+Runemastered Twig Focus	Foci
+Runemastered Twilight Tiara	Helmets
+Runemastered Utility Wraps	Gloves
+Runemastered Vaal Cuirass	Body Armours
+Runemastered Vaal Tower Shield	Shields
+Runemastered Vagabond Armour	Body Armours
+Runemastered Vampiric Longsword	Two Hand Swords
+Runemastered Veiled Mask	Helmets
+Runemastered Velour Shoes	Boots
+Runemastered Velvet Cap	Helmets
+Runemastered Venerable Defender	Shields
+Runemastered Veridical Chain	Amulets
+Runemastered Verisium Cuffs	Gloves
+Runemastered Vermeil Circlet	Helmets
+Runemastered Viper Cap	Helmets
+Runemastered Visored Helm	Helmets
+Runemastered Voodoo Focus	Foci
+Runemastered Votive Raiment	Body Armours
+Runemastered Warding Quarterstaff	Quarterstaves
+Runemastered Warrior Greathelm	Helmets
+Runemastered Waxed Jacket	Body Armours
+Runemastered Wayfarer Jacket	Body Armours
+Runemastered Wicker Tiara	Helmets
+Runemastered Wooden Buckler	Bucklers
+Runemastered Wooden Club	One Hand Maces
+Runemastered Woven Focus	Foci
+Runemastered Wrapped Greathelm	Helmets
+Runemastered Wrapped Sandals	Boots
+Runic Fork	Wands
+Runic Shortsword	One Hand Swords
+Runner Vest	Body Armours
+Rusted Cuirass	Body Armours
+Rusted Greathelm	Helmets
+Sabre	One Hand Swords
+Sacral Quiver	Quivers
+Sacramental Robe	Body Armours
+Sacred Focus	Foci
+Sacred Maul	Two Hand Maces
+Sacrificial Axe	One Hand Axes
+Sacrificial Mantle	Body Armours
+Sacrificial Regalia	Body Armours
+Saintly Crown	Helmets
+Sanctified Staff	Staves
+Sanctuary Sword	One Hand Swords
+Sandsworn Cuirass	Body Armours
+Sandsworn Sandals	Boots
+Sandsworn Tiara	Helmets
+Sapphire	Jewels
+Sapphire Charm	Charms
+Sapphire Ring	Rings
+Savage Greataxe	Two Hand Axes
+Saw Blade	Two Hand Swords
+Scale Mail	Body Armours
+Scalper's Jacket	Body Armours
+Scarlet Pendant	Amulets
+Scholar's Raiment	Body Armours
+Scimitar	One Hand Swords
+Scoundrel Armour	Body Armours
+Scoundrel Jacket	Body Armours
+Scout's Vest	Body Armours
+Seaglass Spear	Spears
+Searing Wand	Wands
+Seastorm Mantle	Body Armours
+Sectarian Crest Shield	Shields
+Sectioned Bracers	Gloves
+Secured Leggings	Boots
+Secured Wraps	Gloves
+Seer Crest Shield	Shields
+Sekhema Sandals	Boots
+Sekheman Crest Shield	Shields
+Sentinel Greathelm	Helmets
+Serpentscale Boots	Boots
+Serpentscale Coat	Body Armours
+Serrated Quiver	Quivers
+Shabby Hood	Helmets
+Shaded Mask	Helmets
+Shaman Mantle	Body Armours
+Shamanistic Leggings	Boots
+Sharktooth Claw	Claws
+Shielded Helm	Helmets
+Shortbow	Bows
+Shortsword	One Hand Swords
+Shrine Sceptre	Sceptres
+Shrouded Mail	Body Armours
+Shrouded Vest	Body Armours
+Sickle Sword	One Hand Swords
+Siege Crossbow	Crossbows
+Sigil Crest Shield	Shields
+Signet Cuffs	Gloves
+Silk Robe	Body Armours
+Silk Slippers	Boots
+Silver Charm	Charms
+Silverbuckled Shoes	Boots
+Simple Dagger	Daggers
+Sinew Belt	Belts
+Sinister Quarterstaff	Quarterstaves
+Siphoning Wand	Wands
+Sirenscale Gloves	Gloves
+Skinning Knife	Daggers
+Skulking Mask	Helmets
+Skullcrusher Quarterstaff	Quarterstaves
+Skycrown Tiara	Helmets
+Slaughter Blade	One Hand Swords
+Sleek Boots	Boots
+Sleek Jacket	Body Armours
+Slender Flail	Flails
+Slicing Quarterstaff	Quarterstaves
+Slim Mace	One Hand Maces
+Slipstrike Vest	Body Armours
+Smithing Hammer	One Hand Maces
+Smooth Quarterstaff	Quarterstaves
+Smuggler Coat	Body Armours
+Snakewood Greathammer	Two Hand Maces
+Snakewood Shortbow	Bows
+Snare Trap	Traps
+Soaring Mask	Helmets
+Soaring Spear	Spears
+Soaring Targe	Shields
+Solar Amulet	Amulets
+Soldier Cuirass	Body Armours
+Soldier Greathelm	Helmets
+Soldier Helm	Helmets
+Soldiering Sabatons	Boots
+Solemn Maul	Two Hand Maces
+Solid Mask	Helmets
+Sombre Gloves	Gloves
+Sorcerous Tiara	Helmets
+Spectral Kris	Daggers
+Spike Trap	Traps
+Spiked Bracers	Gloves
+Spiked Buckler	Bucklers
+Spiked Club	One Hand Maces
+Spiked Spear	Spears
+Spikeward Buckler	Bucklers
+Spined Bracers	Gloves
+Spiny Talisman	Talismans
+Spiral Wraps	Gloves
+Spired Greathelm	Helmets
+Spiritbone Crown	Helmets
+Splintered Flail	Flails
+Splintered Tower Shield	Shields
+Splitting Greataxe	Two Hand Axes
+Stacked Sabatons	Boots
+Staghorn Focus	Foci
+Stalking Belt	Belts
+Stalking Bracers	Gloves
+Stalking Spear	Spears
+Staunching Charm	Charms
+Steel Plate	Body Armours
+Steelhead Spear	Spears
+Steelmail Gauntlets	Gloves
+Steelpoint Quarterstaff	Quarterstaves
+Steelpoint Shoes	Boots
+Stellar Amulet	Amulets
+Stitched Gloves	Gloves
+Stocky Mitts	Gloves
+Stoic Crest Shield	Shields
+Stoic Sceptre	Sceptres
+Stone Charm	Charms
+Stone Cuirass	Body Armours
+Stone Flail	Flails
+Stone Greaves	Boots
+Stone Targe	Shields
+Stone Tower Shield	Shields
+Storm Dagger	Daggers
+Stout Crossbow	Crossbows
+Stratified Targe	Shields
+Straw Sandals	Boots
+Strider Vest	Body Armours
+Strife Pick	One Hand Maces
+Striking Quarterstaff	Quarterstaves
+Striking Spear	Spears
+Structured Hammer	One Hand Maces
+Studded Boots	Boots
+Studded Greatclub	Two Hand Maces
+Studded Sandals	Boots
+Studded Targe	Shields
+Studded Vest	Body Armours
+Sturdy Crossbow	Crossbows
+Suede Bracers	Gloves
+Swathed Cap	Helmets
+Swift Bracers	Gloves
+Swift Spear	Spears
+Swiftstalker Coat	Body Armours
+Talon Claw	Claws
+Tasalian Focus	Foci
+Tasalian Greaves	Boots
+Tattered Robe	Body Armours
+Taut Crossbow	Crossbows
+Tawhoan Greatclub	Two Hand Maces
+Tawhoan Tower Shield	Shields
+Tearing Flail	Flails
+Tempered Mitts	Gloves
+Templar Vestments	Body Armours
+Temple Maul	Two Hand Maces
+Temple Spear	Spears
+Temporal Blade	One Hand Swords
+Tenebrous Amulet	Amulets
+Tenebrous Crown	Helmets
+Tenebrous Ring	Rings
+Tense Crossbow	Crossbows
+Tethering Bands	Gloves
+Thane Mail	Body Armours
+Thawing Charm	Charms
+Threaded Shoes	Boots
+Thunder Talisman	Talismans
+Tideseer Mantle	Body Armours
+Time-Lost Diamond	Jewels
+Time-Lost Emerald	Jewels
+Time-Lost Ruby	Jewels
+Time-Lost Sapphire	Jewels
+Timeless Jewel	Jewels
+Titan Mitts	Gloves
+Tonal Focus	Foci
+Topaz Charm	Charms
+Topaz Ring	Rings
+Torment Club	One Hand Maces
+Torn Gloves	Gloves
+Torture Wand	Wands
+Totemic Greatclub	Two Hand Maces
+Totemic Greaves	Boots
+Tournament Mail	Body Armours
+Toxic Quiver	Quivers
+Trailblazer Armour	Body Armours
+Transcendent Life Flask	Life Flasks
+Transcendent Mana Flask	Mana Flasks
+Trapper Hood	Helmets
+Trarthan Cannon	Crossbows
+Treasured Blade	One Hand Swords
+Treerunner Shoes	Boots
+Tribal Bow	Bows
+Tribal Mask	Helmets
+Trimmed Greaves	Boots
+Twig Circlet	Helmets
+Twig Focus	Foci
+Twilight Longsword	Two Hand Swords
+Twilight Tiara	Helmets
+Twin Bow	Bows
+Twin Crossbow	Crossbows
+Twin Flail	Flails
+Twisted Amulet	Amulets
+Twisted Wand	Wands
+Two-Point Quiver	Quivers
+Two-Stone Ring	Rings
+Tyrant Blade	Two Hand Swords
+Ultimate Life Flask	Life Flasks
+Ultimate Mana Flask	Mana Flasks
+Umbral Garb	Body Armours
+Unset Ring	Rings
+Urn Trap	Traps
+Utility Belt	Belts
+Utility Wraps	Gloves
+Utzaal Cuirass	Body Armours
+Vaal Crest Shield	Shields
+Vaal Cuirass	Body Armours
+Vaal Gloves	Gloves
+Vaal Greaves	Boots
+Vaal Mitts	Gloves
+Vaal Tower Shield	Shields
+Vaal Wraps	Gloves
+Vagabond Armour	Body Armours
+Vampiric Longsword	Two Hand Swords
+Vampiric Sword	One Hand Swords
+Varnished Crossbow	Crossbows
+Veiled Mask	Helmets
+Velour Shoes	Boots
+Velvet Cap	Helmets
+Venerable Defender	Shields
+Venerated Mantle	Body Armours
+Veridical Chain	Amulets
+Vermeil Circlet	Helmets
+Veteran Sabatons	Boots
+Vicious Talisman	Talismans
+Vile Greataxe	Two Hand Axes
+Vile Robe	Body Armours
+Viper Cap	Helmets
+Visceral Quiver	Quivers
+Visored Helm	Helmets
+Vitalic Ring	Rings
+Volant Quiver	Quivers
+Volatile Wand	Wands
+Voltaic Staff	Staves
+Voltaic Trap	Traps
+Voltfang Talisman	Talismans
+Voodoo Focus	Foci
+Votive Raiment	Body Armours
+Wanderer Armour	Body Armours
+Wanderer Shoes	Boots
+War Spear	Spears
+War Wraps	Gloves
+Warbow	Bows
+Warded Helm	Helmets
+Warden Bow	Bows
+Warding Quarterstaff	Quarterstaves
+Warlock Leggings	Boots
+Warlord Cuirass	Body Armours
+Warmonger Bow	Bows
+Warmonger Greathelm	Helmets
+Warpick	One Hand Maces
+Warrior Greathelm	Helmets
+Waxed Jacket	Body Armours
+Waxing Quarterstaff	Quarterstaves
+Wayfarer Jacket	Body Armours
+Wayfarer Shoes	Boots
+Wayward Crest Shield	Shields
+Weaver Leggings	Boots
+Whorl Focus	Foci
+Wicker Tiara	Helmets
+Wide Belt	Belts
+Wildwood Talisman	Talismans
+Wingbeat Talisman	Talismans
+Winged Dagger	Daggers
+Winged Spear	Spears
+Withered Wand	Wands
+Wolfbone Claw	Claws
+Wolfskin Mantle	Body Armours
+Wooden Buckler	Bucklers
+Wooden Club	One Hand Maces
+Wool Cap	Helmets
+Woven Cap	Helmets
+Woven Focus	Foci
+Wrapped Cap	Helmets
+Wrapped Greathelm	Helmets
+Wrapped Quarterstaff	Quarterstaves
+Wrapped Sandals	Boots
+Wrath Sceptre	Sceptres
+Wreath Focus	Foci
+Wyrmscale Coat	Body Armours
+Zealot Bow	Bows
+Zealot Crown	Helmets
+Zealot Gauntlets	Gloves
+Zealot Greathammer	Two Hand Maces
+Zenith Vestments	Body Armours

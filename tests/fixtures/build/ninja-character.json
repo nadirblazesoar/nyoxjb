@@ -1,0 +1,855 @@
+{
+ "type": "found",
+ "charModel": {
+  "account": "ExileExample#0000",
+  "name": "ExampleChar",
+  "league": "Conquerors of Wraeclast",
+  "class": "Infernalist",
+  "level": 92,
+  "passiveTreeName": "PassiveTree-0_4",
+  "useSecondWeaponSet": false,
+  "items": [
+   {
+    "itemSlot": 0,
+    "itemData": {
+     "name": "Doom Spire",
+     "typeLine": "Chiming Staff",
+     "baseType": "Chiming Staff",
+     "frameType": 2,
+     "icon": null,
+     "ilvl": 82,
+     "inventoryId": "Weapon",
+     "identified": true,
+     "corrupted": false,
+     "implicitMods": [
+      "Grants Skill: Level 20 Sigil of Power"
+     ],
+     "explicitMods": [
+      "+5 to Level of all Fire Spell Skills",
+      "112% increased Spell Damage",
+      "Gain 14% of Damage as Extra Fire Damage",
+      "28% increased Cast Speed",
+      "+31% to [CriticalHit|Critical Hit Chance] for Spells"
+     ],
+     "runeMods": [],
+     "enchantMods": [],
+     "craftedMods": [],
+     "properties": [
+      {
+       "name": "Quality",
+       "values": [
+        [
+         "+20%",
+         1
+        ]
+       ],
+       "displayMode": 0
+      }
+     ],
+     "socketedItems": []
+    }
+   },
+   {
+    "itemSlot": 0,
+    "itemData": {
+     "name": "Crown of Eyes",
+     "typeLine": "Hubris Circlet",
+     "baseType": "Hubris Circlet",
+     "frameType": 3,
+     "icon": null,
+     "ilvl": 80,
+     "inventoryId": "Helm",
+     "identified": true,
+     "corrupted": false,
+     "implicitMods": [],
+     "explicitMods": [
+      "+82 to maximum Energy Shield",
+      "Increases and Reductions to Spell Damage also apply to Attacks",
+      "+18% to all [ElementalDamage|Elemental] [Resistances|Resistances]"
+     ],
+     "runeMods": [
+      "+12% to Fire Resistance"
+     ],
+     "enchantMods": [],
+     "craftedMods": [],
+     "properties": [
+      {
+       "name": "Energy Shield",
+       "values": [
+        [
+         "248",
+         1
+        ]
+       ],
+       "displayMode": 0
+      }
+     ],
+     "socketedItems": [
+      {
+       "typeLine": "Greater Desert Rune",
+       "frameType": 5
+      }
+     ]
+    }
+   },
+   {
+    "itemSlot": 0,
+    "itemData": {
+     "name": "Sorrow Shell",
+     "typeLine": "Vile Robe",
+     "baseType": "Vile Robe",
+     "frameType": 2,
+     "icon": null,
+     "ilvl": 80,
+     "inventoryId": "BodyArmour",
+     "identified": true,
+     "corrupted": false,
+     "implicitMods": [],
+     "explicitMods": [
+      "+96 to maximum Energy Shield",
+      "84% increased Energy Shield",
+      "+42 to [Spirit|Spirit]",
+      "+38% to [Resistances|Cold Resistance]",
+      "+29% to [Resistances|Lightning Resistance]"
+     ],
+     "runeMods": [
+      "+14% to Fire Resistance",
+      "+14% to Fire Resistance"
+     ],
+     "enchantMods": [],
+     "craftedMods": [],
+     "properties": [
+      {
+       "name": "Energy Shield",
+       "values": [
+        [
+         "512",
+         1
+        ]
+       ],
+       "displayMode": 0
+      },
+      {
+       "name": "Evasion Rating",
+       "values": [
+        [
+         "188",
+         1
+        ]
+       ],
+       "displayMode": 0
+      }
+     ],
+     "socketedItems": [
+      {
+       "typeLine": "Greater Desert Rune",
+       "frameType": 5
+      },
+      {
+       "typeLine": "Greater Desert Rune",
+       "frameType": 5
+      }
+     ]
+    }
+   },
+   {
+    "itemSlot": 0,
+    "itemData": {
+     "name": "Grim Grip",
+     "typeLine": "Sirenscale Gloves",
+     "baseType": "Sirenscale Gloves",
+     "frameType": 2,
+     "icon": null,
+     "ilvl": 80,
+     "inventoryId": "Gloves",
+     "identified": true,
+     "corrupted": false,
+     "implicitMods": [],
+     "explicitMods": [
+      "+51 to maximum Energy Shield",
+      "+78 to maximum Life",
+      "+36% to [Resistances|Fire Resistance]",
+      "+24% to [Resistances|Chaos Resistance]"
+     ],
+     "runeMods": [],
+     "enchantMods": [],
+     "craftedMods": [],
+     "properties": [],
+     "socketedItems": []
+    }
+   },
+   {
+    "itemSlot": 0,
+    "itemData": {
+     "name": "Rapture Stride",
+     "typeLine": "Silk Slippers",
+     "baseType": "Silk Slippers",
+     "frameType": 2,
+     "icon": null,
+     "ilvl": 80,
+     "inventoryId": "Boots",
+     "identified": true,
+     "corrupted": false,
+     "implicitMods": [],
+     "explicitMods": [
+      "30% increased Movement Speed",
+      "+64 to maximum Energy Shield",
+      "+89 to maximum Life",
+      "+40% to [Resistances|Lightning Resistance]"
+     ],
+     "runeMods": [],
+     "enchantMods": [],
+     "craftedMods": [
+      "+11% to Cold Resistance"
+     ],
+     "properties": [],
+     "socketedItems": []
+    }
+   },
+   {
+    "itemSlot": 0,
+    "itemData": {
+     "name": "Ingenuity",
+     "typeLine": "Utility Belt",
+     "baseType": "Utility Belt",
+     "frameType": 3,
+     "icon": null,
+     "ilvl": 80,
+     "inventoryId": "Belt",
+     "identified": true,
+     "corrupted": false,
+     "implicitMods": [],
+     "explicitMods": [
+      "+28% to [Resistances|Cold Resistance]",
+      "+27% to [Resistances|Lightning Resistance]",
+      "Charms gain 0.15 charges per Second"
+     ],
+     "runeMods": [],
+     "enchantMods": [],
+     "craftedMods": [],
+     "properties": [],
+     "socketedItems": []
+    }
+   },
+   {
+    "itemSlot": 0,
+    "itemData": {
+     "name": "Soul Locket",
+     "typeLine": "Lapis Amulet",
+     "baseType": "Lapis Amulet",
+     "frameType": 2,
+     "icon": null,
+     "ilvl": 80,
+     "inventoryId": "Amulet",
+     "identified": true,
+     "corrupted": false,
+     "implicitMods": [
+      "+28 to Intelligence"
+     ],
+     "explicitMods": [
+      "+3 to Level of all Spell Skills",
+      "+48 to maximum Mana",
+      "+34 to [Spirit|Spirit]",
+      "+31% to [Resistances|Fire Resistance]"
+     ],
+     "runeMods": [],
+     "enchantMods": [
+      "Allocates Arcane Surge"
+     ],
+     "craftedMods": [],
+     "properties": [],
+     "socketedItems": []
+    }
+   },
+   {
+    "itemSlot": 0,
+    "itemData": {
+     "name": "Cataclysm Coil",
+     "typeLine": "Ruby Ring",
+     "baseType": "Ruby Ring",
+     "frameType": 2,
+     "icon": null,
+     "ilvl": 80,
+     "inventoryId": "Ring",
+     "identified": true,
+     "corrupted": false,
+     "implicitMods": [
+      "+28% to Fire Resistance"
+     ],
+     "explicitMods": [
+      "+71 to maximum Life",
+      "+35% to [Resistances|Cold Resistance]",
+      "Adds 18 to 34 Fire damage to Attacks",
+      "+142 to Accuracy Rating"
+     ],
+     "runeMods": [],
+     "enchantMods": [],
+     "craftedMods": [],
+     "properties": [],
+     "socketedItems": []
+    }
+   },
+   {
+    "itemSlot": 0,
+    "itemData": {
+     "name": "Evergrasping Ring",
+     "typeLine": "Pearl Ring",
+     "baseType": "Pearl Ring",
+     "frameType": 3,
+     "icon": null,
+     "ilvl": 80,
+     "inventoryId": "Ring2",
+     "identified": true,
+     "corrupted": true,
+     "implicitMods": [
+      "+9% to Cold Resistance"
+     ],
+     "explicitMods": [
+      "+20% to all Elemental Resistances",
+      "Gain 5% of Damage as Extra Fire Damage"
+     ],
+     "runeMods": [],
+     "enchantMods": [],
+     "craftedMods": [],
+     "properties": [],
+     "socketedItems": []
+    }
+   },
+   {
+    "itemSlot": 0,
+    "itemData": {
+     "name": "Morbid Ward",
+     "typeLine": "Tasalian Focus",
+     "baseType": "Tasalian Focus",
+     "frameType": 2,
+     "icon": null,
+     "ilvl": 80,
+     "inventoryId": "Offhand",
+     "identified": true,
+     "corrupted": false,
+     "implicitMods": [],
+     "explicitMods": [
+      "+71 to maximum Energy Shield",
+      "68% increased Spell Damage",
+      "+21% to [Resistances|Chaos Resistance]"
+     ],
+     "runeMods": [],
+     "enchantMods": [],
+     "craftedMods": [],
+     "properties": [
+      {
+       "name": "Energy Shield",
+       "values": [
+        [
+         "96",
+         1
+        ]
+       ],
+       "displayMode": 0
+      }
+     ],
+     "socketedItems": []
+    }
+   }
+  ],
+  "flasks": [
+   {
+    "itemSlot": 0,
+    "itemData": {
+     "name": "",
+     "typeLine": "Ultimate Life Flask of the Opulent",
+     "baseType": "Ultimate Life Flask of the Opulent",
+     "frameType": 1,
+     "icon": null,
+     "ilvl": 80,
+     "inventoryId": "Flask",
+     "identified": true,
+     "corrupted": false,
+     "implicitMods": [],
+     "explicitMods": [
+      "50% increased Flask Charges gained",
+      "Recover 25% of maximum Life"
+     ],
+     "runeMods": [],
+     "enchantMods": [],
+     "craftedMods": [],
+     "properties": [],
+     "socketedItems": []
+    }
+   },
+   {
+    "itemSlot": 0,
+    "itemData": {
+     "name": "",
+     "typeLine": "Ultimate Mana Flask of the Wise",
+     "baseType": "Ultimate Mana Flask of the Wise",
+     "frameType": 1,
+     "icon": null,
+     "ilvl": 80,
+     "inventoryId": "Flask",
+     "identified": true,
+     "corrupted": false,
+     "implicitMods": [],
+     "explicitMods": [
+      "Gains 0.20 charges per Second"
+     ],
+     "runeMods": [],
+     "enchantMods": [],
+     "craftedMods": [],
+     "properties": [],
+     "socketedItems": []
+    }
+   },
+   {
+    "itemSlot": 0,
+    "itemData": {
+     "name": "Nascent Hope",
+     "typeLine": "Thawing Charm",
+     "baseType": "Thawing Charm",
+     "frameType": 3,
+     "icon": null,
+     "ilvl": 80,
+     "inventoryId": "Flask",
+     "identified": true,
+     "corrupted": false,
+     "implicitMods": [],
+     "explicitMods": [
+      "Used when you become Frozen",
+      "Grants 18 Life when used"
+     ],
+     "runeMods": [],
+     "enchantMods": [],
+     "craftedMods": [],
+     "properties": [],
+     "socketedItems": []
+    }
+   }
+  ],
+  "jewels": [
+   {
+    "itemSlot": 0,
+    "itemData": {
+     "name": "Phoenix Spark",
+     "typeLine": "Ruby",
+     "baseType": "Ruby",
+     "frameType": 2,
+     "icon": null,
+     "ilvl": 80,
+     "inventoryId": "PassiveJewels",
+     "identified": true,
+     "corrupted": false,
+     "implicitMods": [],
+     "explicitMods": [
+      "14% increased Fire Damage",
+      "8% increased Cast Speed"
+     ],
+     "runeMods": [],
+     "enchantMods": [],
+     "craftedMods": [],
+     "properties": [],
+     "socketedItems": []
+    }
+   },
+   {
+    "itemSlot": 0,
+    "itemData": {
+     "name": "Megalomaniac",
+     "typeLine": "Diamond",
+     "baseType": "Diamond",
+     "frameType": 3,
+     "icon": null,
+     "ilvl": 80,
+     "inventoryId": "PassiveJewels",
+     "identified": true,
+     "corrupted": false,
+     "implicitMods": [],
+     "explicitMods": [
+      "Allocates Burning Nature",
+      "Allocates Arcane Surge"
+     ],
+     "runeMods": [],
+     "enchantMods": [],
+     "craftedMods": [],
+     "properties": [],
+     "socketedItems": []
+    }
+   }
+  ],
+  "skills": [
+   {
+    "itemSlot": 0,
+    "allGems": [
+     {
+      "name": "Fireball",
+      "level": 21,
+      "quality": 20,
+      "itemData": {
+       "support": false,
+       "icon": null,
+       "typeLine": "Fireball"
+      }
+     },
+     {
+      "name": "Fire Penetration",
+      "level": 3,
+      "quality": 0,
+      "itemData": {
+       "support": true,
+       "icon": null,
+       "typeLine": "Fire Penetration"
+      }
+     },
+     {
+      "name": "Controlled Destruction",
+      "level": 3,
+      "quality": 0,
+      "itemData": {
+       "support": true,
+       "icon": null,
+       "typeLine": "Controlled Destruction"
+      }
+     },
+     {
+      "name": "Arcane Tempo",
+      "level": 3,
+      "quality": 0,
+      "itemData": {
+       "support": true,
+       "icon": null,
+       "typeLine": "Arcane Tempo"
+      }
+     },
+     {
+      "name": "Pinpoint Critical",
+      "level": 2,
+      "quality": 0,
+      "itemData": {
+       "support": true,
+       "icon": null,
+       "typeLine": "Pinpoint Critical"
+      }
+     },
+     {
+      "name": "Elemental Focus",
+      "level": 3,
+      "quality": 0,
+      "itemData": {
+       "support": true,
+       "icon": null,
+       "typeLine": "Elemental Focus"
+      }
+     }
+    ],
+    "dps": [
+     {
+      "name": "Fireball",
+      "damage": [
+       412880.0
+      ],
+      "dotDps": 38211.0
+     }
+    ]
+   },
+   {
+    "itemSlot": 0,
+    "allGems": [
+     {
+      "name": "Flame Wall",
+      "level": 20,
+      "quality": 20,
+      "itemData": {
+       "support": false,
+       "icon": null,
+       "typeLine": "Flame Wall"
+      }
+     },
+     {
+      "name": "Burning Inscription",
+      "level": 3,
+      "quality": 0,
+      "itemData": {
+       "support": true,
+       "icon": null,
+       "typeLine": "Burning Inscription"
+      }
+     },
+     {
+      "name": "Magnified Effect",
+      "level": 3,
+      "quality": 0,
+      "itemData": {
+       "support": true,
+       "icon": null,
+       "typeLine": "Magnified Effect"
+      }
+     }
+    ],
+    "dps": [
+     {
+      "name": "Flame Wall",
+      "damage": [
+       96410.0
+      ]
+     }
+    ]
+   },
+   {
+    "itemSlot": 0,
+    "allGems": [
+     {
+      "name": "Archmage",
+      "level": 20,
+      "quality": 0,
+      "itemData": {
+       "support": false,
+       "icon": null,
+       "typeLine": "Archmage"
+      }
+     },
+     {
+      "name": "Clarity",
+      "level": 20,
+      "quality": 0,
+      "itemData": {
+       "support": false,
+       "icon": null,
+       "typeLine": "Clarity"
+      }
+     }
+    ],
+    "dps": []
+   },
+   {
+    "itemSlot": 0,
+    "allGems": [
+     {
+      "name": "Cast on Critical",
+      "level": 20,
+      "quality": 0,
+      "itemData": {
+       "support": false,
+       "icon": null,
+       "typeLine": "Cast on Critical"
+      }
+     },
+     {
+      "name": "Frost Wall",
+      "level": 19,
+      "quality": 0,
+      "itemData": {
+       "support": false,
+       "icon": null,
+       "typeLine": "Frost Wall"
+      }
+     },
+     {
+      "name": "Lightning Conduit",
+      "level": 19,
+      "quality": 0,
+      "itemData": {
+       "support": false,
+       "icon": null,
+       "typeLine": "Lightning Conduit"
+      }
+     }
+    ],
+    "dps": []
+   },
+   {
+    "itemSlot": 0,
+    "allGems": [
+     {
+      "name": "Flame Blast",
+      "level": 20,
+      "quality": 10,
+      "itemData": {
+       "support": false,
+       "icon": null,
+       "typeLine": "Flame Blast"
+      }
+     },
+     {
+      "name": "Infernal Legion",
+      "level": 3,
+      "quality": 0,
+      "itemData": {
+       "support": true,
+       "icon": null,
+       "typeLine": "Infernal Legion"
+      }
+     }
+    ],
+    "dps": [
+     {
+      "name": "Flame Blast",
+      "damage": [
+       188700.0
+      ]
+     }
+    ]
+   }
+  ],
+  "keystones": [
+   {
+    "name": "Eldritch Battery",
+    "icon": null,
+    "stats": [
+     "Converts all Energy Shield to Mana",
+     "Doubles Mana Costs"
+    ]
+   },
+   {
+    "name": "Chaos Inoculation",
+    "icon": null,
+    "stats": [
+     "Maximum Life becomes 1",
+     "Immune to Chaos Damage"
+    ]
+   },
+   {
+    "name": "Unwavering Stance",
+    "icon": null,
+    "stats": [
+     "Cannot be Stunned",
+     "Cannot Dodge Roll or Sprint"
+    ]
+   }
+  ],
+  "passiveSelection": [
+   1000,
+   1001,
+   1002,
+   1003,
+   1004,
+   1005,
+   1006,
+   1007,
+   1008,
+   1009,
+   1010,
+   1011,
+   1012,
+   1013,
+   1014,
+   1015,
+   1016,
+   1017,
+   1018,
+   1019,
+   1020,
+   1021,
+   1022,
+   1023,
+   1024,
+   1025,
+   1026,
+   1027,
+   1028,
+   1029,
+   1030,
+   1031,
+   1032,
+   1033,
+   1034,
+   1035,
+   1036,
+   1037,
+   1038,
+   1039,
+   1040,
+   1041,
+   1042,
+   1043,
+   1044,
+   1045,
+   1046,
+   1047,
+   1048,
+   1049,
+   1050,
+   1051,
+   1052,
+   1053,
+   1054,
+   1055,
+   1056,
+   1057,
+   1058,
+   1059,
+   1060,
+   1061,
+   1062,
+   1063,
+   1064,
+   1065,
+   1066,
+   1067,
+   1068,
+   1069,
+   1070,
+   1071,
+   1072,
+   1073,
+   1074,
+   1075,
+   1076,
+   1077,
+   1078,
+   1079,
+   1080,
+   1081,
+   1082,
+   1083,
+   1084,
+   1085,
+   1086,
+   1087,
+   1088,
+   1089,
+   1090,
+   1091,
+   1092,
+   1093,
+   1094,
+   1095,
+   1096,
+   1097,
+   1098,
+   1099,
+   1100,
+   1101,
+   1102,
+   1103,
+   1104,
+   1105,
+   1106,
+   1107,
+   1108,
+   1109,
+   1110,
+   1111,
+   1112,
+   1113,
+   1114,
+   1115,
+   1116,
+   1117
+  ],
+  "defensiveStats": {
+   "life": 1,
+   "energyShield": 8412,
+   "mana": 3124,
+   "spirit": 271,
+   "ward": 0,
+   "armour": 0,
+   "evasionRating": 1882,
+   "fireResistance": 75,
+   "coldResistance": 75,
+   "lightningResistance": 75,
+   "chaosResistance": 100,
+   "blockChance": 0,
+   "deflectChance": 12,
+   "movementSpeed": 30
+  }
+ }
+}

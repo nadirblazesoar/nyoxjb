@@ -1,0 +1,14 @@
+{"patch":"1.0.0.5.3",
+"files":["data/statdescriptions/stat_descriptions.csd","data/statdescriptions/passive_skill_stat_descriptions.csd","data/statdescriptions/passive_skill_aura_stat_descriptions.csd","data/statdescriptions/gem_stat_descriptions.csd"],
+"tables":[
+{"name":"PassiveSkills","columns":["Id","Name","PassiveSkillGraphId","FlavourText"]},
+{"name":"GemEffects","columns":["Id","Name","SupportText","SupportName","GrantedEffect","GemTags"]},
+{"name":"ActiveSkills","columns":["Id","DisplayedName","Description"]},
+{"name":"GrantedEffects","columns":["Id","ActiveSkill"]},
+{"name":"GemTags","columns":["Id","Name"]},
+{"name":"Ascendancy","columns":["Id","Name"]},
+{"name":"BaseItemTypes","columns":["Id","Name","Inflection"]},
+{"name":"Words","columns":["Wordlist","Text","Text2","Inflection"]},
+{"name":"Mods","columns":["Id","Name","GenerationType","Domain"]},
+{"name":"SkillGems","columns":["BaseItemType","GemEffects"]}
+]}
